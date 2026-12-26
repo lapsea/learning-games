@@ -1,0 +1,461 @@
+{
+  "network": {
+    "total": 1,
+    "nonDataFile": [],
+    "byType": {
+      "document": 1
+    }
+  },
+  "consoleErrs": [],
+  "pageErrs": [],
+  "audioDecode": {
+    "total": 41,
+    "ok": 41,
+    "bad": []
+  },
+  "wordMapping": [
+    {
+      "id": 1,
+      "word": "Bulldozer",
+      "key": "bulldozer",
+      "targetClip": "word_bulldozer",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Bulldozer!",
+      "cardLabel": "Bulldozer",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Bridge",
+        "Tree",
+        "Bulldozer"
+      ]
+    },
+    {
+      "id": 2,
+      "word": "Excavator",
+      "key": "excavator",
+      "targetClip": "word_excavator",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Excavator!",
+      "cardLabel": "Excavator",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Dump truck",
+        "Excavator",
+        "Hammer"
+      ]
+    },
+    {
+      "id": 3,
+      "word": "Dump truck",
+      "key": "dumptruck",
+      "targetClip": "word_dumptruck",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Dump truck!",
+      "cardLabel": "Dump truck",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Dump truck",
+        "Ladder",
+        "Tractor"
+      ]
+    },
+    {
+      "id": 4,
+      "word": "Crane",
+      "key": "crane",
+      "targetClip": "word_crane",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Crane!",
+      "cardLabel": "Crane",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Excavator",
+        "Paint",
+        "Crane"
+      ]
+    },
+    {
+      "id": 5,
+      "word": "Mixer",
+      "key": "mixer",
+      "targetClip": "word_mixer",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Mixer!",
+      "cardLabel": "Mixer",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Mixer",
+        "Dump truck",
+        "Watering can"
+      ]
+    },
+    {
+      "id": 6,
+      "word": "Hammer",
+      "key": "hammer",
+      "targetClip": "word_hammer",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Hammer!",
+      "cardLabel": "Hammer",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Seeds",
+        "Hammer",
+        "Saw"
+      ]
+    },
+    {
+      "id": 7,
+      "word": "Saw",
+      "key": "saw",
+      "targetClip": "word_saw",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Saw!",
+      "cardLabel": "Saw",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Paint",
+        "Ladder",
+        "Saw"
+      ]
+    },
+    {
+      "id": 8,
+      "word": "Ladder",
+      "key": "ladder",
+      "targetClip": "word_ladder",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Ladder!",
+      "cardLabel": "Ladder",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Fence",
+        "Ladder",
+        "Crane"
+      ]
+    },
+    {
+      "id": 9,
+      "word": "Roof",
+      "key": "roof",
+      "targetClip": "word_roof",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Roof!",
+      "cardLabel": "Roof",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Roof",
+        "Tree",
+        "Bridge"
+      ]
+    },
+    {
+      "id": 10,
+      "word": "Paint",
+      "key": "paint",
+      "targetClip": "word_paint",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Paint!",
+      "cardLabel": "Paint",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Seeds",
+        "Mixer",
+        "Paint"
+      ]
+    },
+    {
+      "id": 11,
+      "word": "Bridge",
+      "key": "bridge",
+      "targetClip": "word_bridge",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Bridge!",
+      "cardLabel": "Bridge",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Bridge",
+        "Dam",
+        "Fence"
+      ]
+    },
+    {
+      "id": 12,
+      "word": "Dam",
+      "key": "dam",
+      "targetClip": "word_dam",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Dam!",
+      "cardLabel": "Dam",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Windmill",
+        "Dam",
+        "Bridge"
+      ]
+    },
+    {
+      "id": 13,
+      "word": "River",
+      "key": "river",
+      "targetClip": "word_river",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "River!",
+      "cardLabel": "River",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Roof",
+        "Seeds",
+        "River"
+      ]
+    },
+    {
+      "id": 14,
+      "word": "Tractor",
+      "key": "tractor",
+      "targetClip": "word_tractor",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Tractor!",
+      "cardLabel": "Tractor",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Bulldozer",
+        "Tractor",
+        "Watering can"
+      ]
+    },
+    {
+      "id": 15,
+      "word": "Seeds",
+      "key": "seed",
+      "targetClip": "word_seed",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Seeds!",
+      "cardLabel": "Seeds",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Seeds",
+        "Hammer",
+        "Paint"
+      ]
+    },
+    {
+      "id": 16,
+      "word": "Watering can",
+      "key": "wateringcan",
+      "targetClip": "word_wateringcan",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Watering can!",
+      "cardLabel": "Watering can",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Mixer",
+        "Saw",
+        "Watering can"
+      ]
+    },
+    {
+      "id": 17,
+      "word": "Tree",
+      "key": "tree",
+      "targetClip": "word_tree",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Tree!",
+      "cardLabel": "Tree",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Tree",
+        "Fence",
+        "Ladder"
+      ]
+    },
+    {
+      "id": 18,
+      "word": "Fence",
+      "key": "fence",
+      "targetClip": "word_fence",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Fence!",
+      "cardLabel": "Fence",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Dam",
+        "Fence",
+        "Tree"
+      ]
+    },
+    {
+      "id": 19,
+      "word": "Windmill",
+      "key": "windmill",
+      "targetClip": "word_windmill",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Windmill!",
+      "cardLabel": "Windmill",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Roof",
+        "Crane",
+        "Windmill"
+      ]
+    },
+    {
+      "id": 20,
+      "word": "Valley",
+      "key": "valley",
+      "targetClip": "word_valley",
+      "hasTargetClip": true,
+      "missing": [],
+      "spoken": "Valley!",
+      "cardLabel": "Valley",
+      "storyWordMatchesLabel": true,
+      "spokenMatchesLabel": true,
+      "choiceLabels": [
+        "Bulldozer",
+        "Valley",
+        "Tractor"
+      ]
+    }
+  ],
+  "phaseAfterStart": {
+    "phase": "prompt",
+    "storyIndex": 0
+  },
+  "audioPlay": {
+    "playYes": "resolved",
+    "playWord": "resolved",
+    "sfx": "resolved",
+    "clipReturns": [
+      [
+        "yes",
+        true
+      ],
+      [
+        "word_dumptruck",
+        true
+      ],
+      [
+        "correct",
+        true
+      ]
+    ]
+  },
+  "hitTargetsLandscape": {
+    "replayBtn": {
+      "w": 74,
+      "h": 74,
+      "min": 74,
+      "visible": true
+    },
+    "actionBtn": {
+      "w": 126,
+      "h": 126,
+      "min": 126,
+      "visible": false
+    },
+    "playBtn": {
+      "w": 218,
+      "h": 75,
+      "min": 75,
+      "visible": true
+    },
+    "againBtn": {
+      "w": 337,
+      "h": 75,
+      "min": 75,
+      "visible": true
+    },
+    "cards": [
+      {
+        "id": "bridge",
+        "label": "Bridge",
+        "w": 313,
+        "h": 161
+      },
+      {
+        "id": "tree",
+        "label": "Tree",
+        "w": 313,
+        "h": 161
+      },
+      {
+        "id": "bulldozer",
+        "label": "Bulldozer",
+        "w": 313,
+        "h": 161
+      }
+    ]
+  },
+  "rejections": [],
+  "hitTargetsPortrait": {
+    "replayBtn": {
+      "w": 66,
+      "h": 66
+    },
+    "actionBtn": {
+      "w": 114,
+      "h": 114
+    },
+    "cards": [
+      {
+        "id": "bridge",
+        "w": 236,
+        "h": 191
+      },
+      {
+        "id": "tree",
+        "w": 236,
+        "h": 191
+      },
+      {
+        "id": "bulldozer",
+        "w": 235,
+        "h": 190
+      }
+    ]
+  },
+  "muteCheck": {
+    "isMuted": false,
+    "wordVol": 0.95,
+    "yesVol": 0.92,
+    "speechPlaying": true
+  }
+}

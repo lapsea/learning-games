@@ -1,0 +1,159 @@
+{
+  "perf": {
+    "frames": 359,
+    "avgFrameMs": 34.45,
+    "medianFrameMs": 33.3,
+    "p95FrameMs": 33.4,
+    "p99FrameMs": 116.6,
+    "worstFrameMs": 166.7,
+    "over25ms": 359,
+    "over40ms": 4,
+    "over25Samples": [
+      [
+        0,
+        33.2
+      ],
+      [
+        1,
+        33.4
+      ],
+      [
+        2,
+        33.3
+      ],
+      [
+        3,
+        33.4
+      ],
+      [
+        4,
+        116.6
+      ],
+      [
+        5,
+        133.4
+      ],
+      [
+        6,
+        33.3
+      ],
+      [
+        7,
+        116.7
+      ],
+      [
+        8,
+        33.3
+      ],
+      [
+        9,
+        166.7
+      ],
+      [
+        10,
+        33.3
+      ],
+      [
+        11,
+        33.3
+      ],
+      [
+        12,
+        33.3
+      ],
+      [
+        13,
+        33.4
+      ],
+      [
+        14,
+        33.3
+      ],
+      [
+        15,
+        33.4
+      ],
+      [
+        16,
+        33.3
+      ],
+      [
+        17,
+        33.3
+      ],
+      [
+        18,
+        33.4
+      ],
+      [
+        19,
+        33.3
+      ],
+      [
+        20,
+        33.3
+      ],
+      [
+        21,
+        33.4
+      ],
+      [
+        22,
+        33.3
+      ],
+      [
+        23,
+        33.3
+      ],
+      [
+        24,
+        33.3
+      ]
+    ],
+    "worldDrawCalls": 360,
+    "worldDrawAvgMs": 0.32,
+    "worldDrawWorstMs": 8.1,
+    "worldDrawOver25": 0,
+    "worldDrawOver25Samples": [],
+    "canvasesCreated": 24,
+    "state": {
+      "phase": "complete",
+      "stage": 20,
+      "particles": 0
+    },
+    "dpr": 2,
+    "canvasSize": [
+      2048,
+      1536
+    ]
+  },
+  "resizeThrash": {
+    "canvasesCreated": 0,
+    "largeCanvases": 0,
+    "samples": []
+  },
+  "muteReal": {
+    "isMuted": false,
+    "mediaPlays": 1,
+    "speakCalls": [],
+    "audioLog": [
+      {
+        "t": 46,
+        "src": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqo=",
+        "vol": 0,
+        "paused": true
+      }
+    ]
+  },
+  "audioSpam": {
+    "totalPlays": 51,
+    "activeNow": 0,
+    "activeSrcs": [],
+    "rejections": []
+  },
+  "audioSpamAfter10s": {
+    "activeNow": 0,
+    "activeSrcs": [],
+    "totalAudioEls": 0
+  }
+}

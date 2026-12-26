@@ -1,0 +1,124 @@
+{
+  "steady_landscape": {
+    "startTargets": {
+      "playBtn": {
+        "w": 218,
+        "h": 75
+      },
+      "replayBtn": {
+        "w": 74,
+        "h": 74
+      }
+    },
+    "promptTargets": {
+      "replayBtn": {
+        "w": 74,
+        "h": 74,
+        "top": 14,
+        "bottom": 88
+      },
+      "cards": [
+        {
+          "id": "bridge",
+          "w": 313,
+          "h": 161,
+          "top": 591,
+          "bottom": 752
+        },
+        {
+          "id": "tree",
+          "w": 313,
+          "h": 161,
+          "top": 591,
+          "bottom": 752
+        },
+        {
+          "id": "bulldozer",
+          "w": 313,
+          "h": 161,
+          "top": 591,
+          "bottom": 752
+        }
+      ],
+      "trayBottom": 768,
+      "innerHeight": 768
+    },
+    "actionTargets": {
+      "actionBtn": {
+        "w": 126,
+        "h": 126,
+        "top": 577,
+        "bottom": 703
+      },
+      "trayTop": 798
+    }
+  },
+  "steady_portrait": {
+    "startTargets": {
+      "playBtn": {
+        "w": 201,
+        "h": 68
+      },
+      "replayBtn": {
+        "w": 66,
+        "h": 66
+      }
+    },
+    "promptTargets": {
+      "replayBtn": {
+        "w": 66,
+        "h": 66,
+        "top": 14,
+        "bottom": 80
+      },
+      "cards": [
+        {
+          "id": "bridge",
+          "w": 235,
+          "h": 190,
+          "top": 818,
+          "bottom": 1008
+        },
+        {
+          "id": "tree",
+          "w": 235,
+          "h": 190,
+          "top": 818,
+          "bottom": 1008
+        },
+        {
+          "id": "bulldozer",
+          "w": 235,
+          "h": 190,
+          "top": 818,
+          "bottom": 1008
+        }
+      ],
+      "trayBottom": 1024,
+      "innerHeight": 1024
+    },
+    "actionTargets": {
+      "actionBtn": {
+        "w": 114,
+        "h": 114,
+        "top": 848,
+        "bottom": 962
+      },
+      "trayTop": 1058
+    }
+  },
+  "paradeAndParticles": {
+    "afterComplete": {
+      "phase": "complete",
+      "parade": true,
+      "particlesInState": 0
+    },
+    "secondStory20Action": {
+      "phase": "action",
+      "parade": true,
+      "paradeX": -172.15693467174563,
+      "pX": -172.15693467174563,
+      "particlesInState": 0
+    }
+  }
+}

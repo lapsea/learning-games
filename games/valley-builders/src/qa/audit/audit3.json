@@ -1,0 +1,74 @@
+{
+  "perf": {
+    "frames": 750,
+    "avgFrameMs": 16.67,
+    "medianFrameMs": 16.7,
+    "p95FrameMs": 16.7,
+    "p99FrameMs": 16.8,
+    "worstFrameMs": 16.8,
+    "over25ms": 0,
+    "over40ms": 0,
+    "over25Samples": [],
+    "worldDrawCalls": 751,
+    "worldDrawAvgMs": 0.3,
+    "worldDrawWorstMs": 2.4,
+    "worldDrawOver25": 0,
+    "worldDrawOver25Samples": [],
+    "canvasesCreated": 1,
+    "state": {
+      "phase": "complete",
+      "stage": 20,
+      "particles": 32
+    },
+    "dpr": 2,
+    "canvasSize": [
+      2048,
+      1536
+    ]
+  },
+  "resizeThrash": {
+    "canvasesCreated": 3,
+    "largeCanvases": 0,
+    "samples": [
+      [
+        1600,
+        300,
+        150
+      ],
+      [
+        1600,
+        300,
+        150
+      ],
+      [
+        1600,
+        300,
+        150
+      ]
+    ]
+  },
+  "muteReal": {
+    "isMuted": true,
+    "mediaPlays": 1,
+    "speakCalls": [],
+    "audioLog": [
+      {
+        "t": 83,
+        "src": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqo=",
+        "vol": 0,
+        "paused": true
+      }
+    ]
+  },
+  "audioSpam": {
+    "totalPlays": 13,
+    "activeNow": 0,
+    "activeSrcs": [],
+    "rejections": []
+  },
+  "audioSpamAfter10s": {
+    "activeNow": 0,
+    "activeSrcs": [],
+    "totalAudioEls": 0
+  }
+}

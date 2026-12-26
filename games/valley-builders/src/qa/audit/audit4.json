@@ -1,0 +1,84 @@
+{
+  "frameCpu": {
+    "frames": 360,
+    "avgCpuMs": 0.58,
+    "medianCpuMs": 0.5,
+    "p95CpuMs": 2,
+    "p99CpuMs": 3,
+    "maxCpuMs": 4.7,
+    "over25msCpu": 0,
+    "over16_7msCpu": 0,
+    "worstSamples": [
+      [
+        3,
+        4.7
+      ],
+      [
+        33,
+        3.3
+      ],
+      [
+        154,
+        3.1
+      ],
+      [
+        67,
+        3
+      ],
+      [
+        129,
+        3
+      ],
+      [
+        74,
+        2.6
+      ],
+      [
+        81,
+        2.5
+      ],
+      [
+        88,
+        2.4
+      ],
+      [
+        102,
+        2.4
+      ],
+      [
+        150,
+        2.4
+      ],
+      [
+        95,
+        2.3
+      ],
+      [
+        109,
+        2.3
+      ],
+      [
+        40,
+        2.2
+      ],
+      [
+        47,
+        2.2
+      ],
+      [
+        0,
+        2.1
+      ]
+    ],
+    "rafIntervalAvg": 33.33,
+    "rafIntervalOver25": 360,
+    "phase": "complete"
+  },
+  "audioConcurrency": {
+    "active": 0,
+    "maxActive": 4,
+    "plays": 53,
+    "after10sActive": 0,
+    "after10sMax": 4
+  }
+}

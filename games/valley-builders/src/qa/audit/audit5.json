@@ -1,0 +1,182 @@
+{
+  "thrashDpr1": {
+    "canvasesCreated": 10,
+    "big1600x900orMore": 0,
+    "samples": [
+      [
+        300,
+        150
+      ],
+      [
+        300,
+        150
+      ],
+      [
+        300,
+        150
+      ],
+      [
+        300,
+        150
+      ],
+      [
+        300,
+        150
+      ],
+      [
+        300,
+        150
+      ],
+      [
+        300,
+        150
+      ],
+      [
+        300,
+        150
+      ],
+      [
+        300,
+        150
+      ],
+      [
+        300,
+        150
+      ]
+    ]
+  },
+  "overlapWords": {
+    "activeNow": 0,
+    "tails": [],
+    "distinctEls": 0
+  },
+  "muteDirect": {
+    "isMuted": false,
+    "plays": [
+      {
+        "vol": 0.95,
+        "tail": "qqqqqqqqqqqqqqo="
+      }
+    ]
+  },
+  "targets_landscape": {
+    "replayBtn": {
+      "w": 74,
+      "h": 74,
+      "bottom": 88,
+      "top": 14
+    },
+    "playBtn": {
+      "w": 218,
+      "h": 75,
+      "bottom": 511,
+      "top": 436
+    },
+    "againBtn": {
+      "w": 337,
+      "h": 75,
+      "bottom": 527,
+      "top": 452
+    },
+    "actionBtn": {
+      "w": 126,
+      "h": 126,
+      "bottom": 705,
+      "top": 579
+    },
+    "cards": [
+      {
+        "id": "bridge",
+        "w": 314,
+        "h": 162,
+        "top": 601,
+        "bottom": 763
+      },
+      {
+        "id": "tree",
+        "w": 310,
+        "h": 160,
+        "top": 606,
+        "bottom": 766
+      },
+      {
+        "id": "bulldozer",
+        "w": 297,
+        "h": 153,
+        "top": 623,
+        "bottom": 776
+      }
+    ],
+    "tray": {
+      "x": 0,
+      "y": 579.3834228515625,
+      "width": 1024,
+      "height": 200.265625,
+      "top": 579.3834228515625,
+      "right": 1024,
+      "bottom": 779.6490478515625,
+      "left": 0
+    },
+    "dpr": 2
+  },
+  "targets_portrait": {
+    "replayBtn": {
+      "w": 66,
+      "h": 66,
+      "bottom": 80,
+      "top": 14
+    },
+    "playBtn": {
+      "w": 201,
+      "h": 68,
+      "bottom": 617,
+      "top": 549
+    },
+    "againBtn": {
+      "w": 297,
+      "h": 68,
+      "bottom": 633,
+      "top": 565
+    },
+    "actionBtn": {
+      "w": 114,
+      "h": 114,
+      "bottom": 966,
+      "top": 852
+    },
+    "cards": [
+      {
+        "id": "bridge",
+        "w": 236,
+        "h": 191,
+        "top": 830,
+        "bottom": 1021
+      },
+      {
+        "id": "tree",
+        "w": 233,
+        "h": 188,
+        "top": 835,
+        "bottom": 1023
+      },
+      {
+        "id": "bulldozer",
+        "w": 223,
+        "h": 180,
+        "top": 853,
+        "bottom": 1033
+      }
+    ],
+    "tray": {
+      "x": 0,
+      "y": 808.3312377929688,
+      "width": 768,
+      "height": 229.00006103515625,
+      "top": 808.3312377929688,
+      "right": 768,
+      "bottom": 1037.331298828125,
+      "left": 0
+    },
+    "dpr": 2
+  }
+}

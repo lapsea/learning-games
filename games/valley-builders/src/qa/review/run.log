@@ -1,0 +1,54 @@
+SHOT rv-00-start
+SHOT rv-01-prompt-full
+SHOT rv-01-cards-zoom
+STORY1 {"key":"bulldozer","choices":["bridge","tree","bulldozer"],"word":"Bulldozer","title":"Clear the Path"}
+SHOT rv-01-wrong-feedback
+SHOT rv-01-action-mid
+SHOT rv-01-pedal-zoom
+STORY 2 {"idx":1,"key":"excavator","word":"Excavator","title":"Dig the Hole","choices":["dumptruck","excavator","hammer"],"rects":[{"id":"dumptruck","w":310,"h":168},{"id":"excavator","w":311,"h":169},{"id":"hammer","w":310,"h":168}]}
+SHOT rv-02-action
+STORY 3 {"idx":2,"key":"dumptruck","word":"Dump truck","title":"Haul the Rocks","choices":["dumptruck","ladder","tractor"],"rects":[{"id":"dumptruck","w":310,"h":168},{"id":"ladder","w":311,"h":169},{"id":"tractor","w":310,"h":168}]}
+SHOT rv-03-action
+STORY 4 {"idx":3,"key":"crane","word":"Crane","title":"Lift the Beam","choices":["excavator","paint","crane"],"rects":[{"id":"excavator","w":310,"h":168},{"id":"paint","w":311,"h":169},{"id":"crane","w":310,"h":168}]}
+STORY 5 {"idx":4,"key":"mixer","word":"Mixer","title":"Pour the Concrete","choices":["mixer","dumptruck","wateringcan"],"rects":[{"id":"mixer","w":310,"h":168},{"id":"dumptruck","w":311,"h":169},{"id":"wateringcan","w":310,"h":168}]}
+SHOT rv-05-action
+AFTER 5 stage= 5 phase= prompt
+STORY 6 {"idx":5,"key":"hammer","word":"Hammer","title":"Build the Frame","choices":["seed","hammer","saw"],"rects":[{"id":"seed","w":310,"h":168},{"id":"hammer","w":311,"h":169},{"id":"saw","w":310,"h":168}]}
+STORY 7 {"idx":6,"key":"saw","word":"Saw","title":"Cut the Planks","choices":["paint","ladder","saw"],"rects":[{"id":"paint","w":310,"h":168},{"id":"ladder","w":311,"h":169},{"id":"saw","w":310,"h":168}]}
+STORY 8 {"idx":7,"key":"ladder","word":"Ladder","title":"Reach Up High","choices":["fence","ladder","crane"],"rects":[{"id":"fence","w":310,"h":168},{"id":"ladder","w":311,"h":169},{"id":"crane","w":310,"h":168}]}
+SHOT rv-08-action
+STORY 9 {"idx":8,"key":"roof","word":"Roof","title":"Put On the Roof","choices":["roof","tree","bridge"],"rects":[{"id":"roof","w":310,"h":168},{"id":"tree","w":311,"h":169},{"id":"bridge","w":310,"h":168}]}
+SHOT rv-09-action
+STORY 10 {"idx":9,"key":"paint","word":"Paint","title":"Paint the Cottage","choices":["seed","mixer","paint"],"rects":[{"id":"seed","w":310,"h":168},{"id":"mixer","w":311,"h":169},{"id":"paint","w":310,"h":168}]}
+SHOT rv-10-action
+AFTER 10 stage= 10 phase= prompt
+STORY 11 {"idx":10,"key":"bridge","word":"Bridge","title":"Cross the River","choices":["bridge","dam","fence"],"rects":[{"id":"bridge","w":310,"h":168},{"id":"dam","w":311,"h":169},{"id":"fence","w":310,"h":168}]}
+SHOT rv-11-prompt-full
+SHOT rv-11-action
+STORY 12 {"idx":11,"key":"dam","word":"Dam","title":"Make a Little Dam","choices":["windmill","dam","bridge"],"rects":[{"id":"windmill","w":310,"h":168},{"id":"dam","w":311,"h":169},{"id":"bridge","w":310,"h":168}]}
+STORY 13 {"idx":12,"key":"river","word":"River","title":"Let the Water Flow","choices":["roof","seed","river"],"rects":[{"id":"roof","w":310,"h":168},{"id":"seed","w":311,"h":169},{"id":"river","w":310,"h":168}]}
+SHOT rv-13-action
+AFTER 13 stage= 13 phase= prompt
+STORY 14 {"idx":13,"key":"tractor","word":"Tractor","title":"Plow the Field","choices":["bulldozer","tractor","wateringcan"],"rects":[{"id":"bulldozer","w":310,"h":168},{"id":"tractor","w":311,"h":169},{"id":"wateringcan","w":310,"h":168}]}
+SHOT rv-14-action
+STORY 15 {"idx":14,"key":"seed","word":"Seeds","title":"Sow the Seeds","choices":["seed","hammer","paint"],"rects":[{"id":"seed","w":310,"h":168},{"id":"hammer","w":311,"h":169},{"id":"paint","w":310,"h":168}]}
+STORY 16 {"idx":15,"key":"wateringcan","word":"Watering can","title":"Water the Garden","choices":["mixer","saw","wateringcan"],"rects":[{"id":"mixer","w":310,"h":168},{"id":"saw","w":311,"h":169},{"id":"wateringcan","w":310,"h":168}]}
+SHOT rv-16-action
+STORY 17 {"idx":16,"key":"tree","word":"Tree","title":"Plant Apple Trees","choices":["tree","fence","ladder"],"rects":[{"id":"tree","w":310,"h":168},{"id":"fence","w":311,"h":169},{"id":"ladder","w":310,"h":168}]}
+SHOT rv-17-prompt-full
+SHOT rv-17-action
+AFTER 17 stage= 17 phase= prompt
+STORY 18 {"idx":17,"key":"fence","word":"Fence","title":"Build a Fence","choices":["dam","fence","tree"],"rects":[{"id":"dam","w":310,"h":168},{"id":"fence","w":311,"h":169},{"id":"tree","w":310,"h":168}]}
+SHOT rv-18-action
+STORY 19 {"idx":18,"key":"windmill","word":"Windmill","title":"Wind on the Hill","choices":["roof","crane","windmill"],"rects":[{"id":"roof","w":310,"h":168},{"id":"crane","w":311,"h":169},{"id":"windmill","w":310,"h":168}]}
+SHOT rv-19-action
+STORY 20 {"idx":19,"key":"valley","word":"Valley","title":"Our Rebuilt Valley","choices":["bulldozer","valley","tractor"],"rects":[{"id":"bulldozer","w":310,"h":168},{"id":"valley","w":311,"h":169},{"id":"tractor","w":310,"h":168}]}
+SHOT rv-20-action
+AFTER 20 stage= 20 phase= complete
+SHOT rv-21-complete
+SHOT rv-21-valley-zoom
+SHOT rv-ipad-land-s20-prompt
+SHOT rv-ipad-land-cards
+SHOT rv-ipad-port-s20-prompt
+SHOT rv-ipad-port-stage20
+DONE
