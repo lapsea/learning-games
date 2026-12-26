@@ -1,0 +1,53 @@
+/* 新版统一主题变量与基础重置（所有模块共享，禁止覆盖色板） */
+:root {
+  --c-cream: #FFF6E8;
+  --c-paper: #FFFDF8;
+  --c-cocoa: #4A3528;
+  --c-cocoa-soft: #7A5C48;
+  --c-coral: #FF7A59;
+  --c-coral-dark: #D95D40;
+  --c-mint: #66D9B0;
+  --c-mint-dark: #43B58E;
+  --c-sun: #FFD166;
+  --c-sun-dark: #DDA73F;
+  --c-lavender: #B39DDB;
+  --c-lavender-dark: #8E79BE;
+  --c-sky: #8FD3F4;
+  --c-sky-dark: #63B4DC;
+  --c-pink: #F7B7D2;
+  --c-wood: #E7BA84;
+  --c-wood-dark: #C99360;
+  --c-pancake: #F5B761;
+  --c-syrup: #C97A3D;
+
+  --stroke: 3.5px solid var(--c-cocoa);
+  --stroke-thin: 2.5px solid var(--c-cocoa);
+  --radius-card: 28px;
+  --radius-pill: 999px;
+  --shadow-card: 0 8px 0 rgba(74, 53, 40, 0.14), 0 18px 34px rgba(74, 53, 40, 0.10);
+  --shadow-btn: 0 6px 0 var(--c-wood-dark);
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+
+  --font-game: "Yuanti SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; width: 100%; height: 100%;
+  overflow: hidden;
+  background: var(--c-cream);
+  color: var(--c-cocoa);
+  font-family: var(--font-game);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+}
+button { font-family: inherit; cursor: pointer; border: none; color: inherit; }
+button:disabled { cursor: default; opacity: 0.5; }
+svg { display: block; }
+.mc-hidden { display: none !important; }

@@ -1,0 +1,906 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Handcrafted miniature valley diorama at golden morning light">
+  <defs>
+    <!-- ============ GRADIENTS ============ -->
+    <linearGradient id="sky" x1="0.08" y1="0" x2="0.82" y2="1">
+      <stop offset="0%" stop-color="#FAF3E2"/>
+      <stop offset="34%" stop-color="#F6EEDC"/>
+      <stop offset="68%" stop-color="#DBE9E6"/>
+      <stop offset="100%" stop-color="#BFDDE8"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.16" cy="0.15" r="0.55">
+      <stop offset="0%" stop-color="#FFF7DA" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#FCEBC4" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FCEBC4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunDisc" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFF9E5"/>
+      <stop offset="65%" stop-color="#FDF0C8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FBE7B4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cloudFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="62%" stop-color="#FBF4E4"/>
+      <stop offset="100%" stop-color="#E8E1D2"/>
+    </linearGradient>
+    <linearGradient id="farHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B7D2C1"/>
+      <stop offset="100%" stop-color="#96BAA7"/>
+    </linearGradient>
+    <linearGradient id="midHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A7CA8E"/>
+      <stop offset="100%" stop-color="#7FA968"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#B2CE7E"/>
+      <stop offset="45%" stop-color="#A9C973"/>
+      <stop offset="100%" stop-color="#86B365"/>
+    </linearGradient>
+    <linearGradient id="riverWater" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#74BFC4"/>
+      <stop offset="45%" stop-color="#4B9EA8"/>
+      <stop offset="100%" stop-color="#368492"/>
+    </linearGradient>
+    <linearGradient id="roadFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0B589"/>
+      <stop offset="55%" stop-color="#CFA073"/>
+      <stop offset="100%" stop-color="#B98559"/>
+    </linearGradient>
+    <linearGradient id="cottageWall" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#FFF4E1"/>
+      <stop offset="60%" stop-color="#FBEBD0"/>
+      <stop offset="100%" stop-color="#EBD5B3"/>
+    </linearGradient>
+    <linearGradient id="cottageSide" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#EBD5B3"/>
+      <stop offset="100%" stop-color="#D9BE99"/>
+    </linearGradient>
+    <linearGradient id="roofLeft" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#E07455"/>
+      <stop offset="55%" stop-color="#D25C42"/>
+      <stop offset="100%" stop-color="#BB4C35"/>
+    </linearGradient>
+    <linearGradient id="roofRight" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#C4533B"/>
+      <stop offset="100%" stop-color="#A8402C"/>
+    </linearGradient>
+    <linearGradient id="yellowPaint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAD16B"/>
+      <stop offset="52%" stop-color="#F2B632"/>
+      <stop offset="100%" stop-color="#D9971F"/>
+    </linearGradient>
+    <linearGradient id="orangePaint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F69A55"/>
+      <stop offset="52%" stop-color="#E8732A"/>
+      <stop offset="100%" stop-color="#C85A1D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#E4F5F4"/>
+      <stop offset="45%" stop-color="#B5DDE3"/>
+      <stop offset="100%" stop-color="#8FBEC9"/>
+    </linearGradient>
+    <linearGradient id="rubber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5C4E43"/>
+      <stop offset="55%" stop-color="#433830"/>
+      <stop offset="100%" stop-color="#332B25"/>
+    </linearGradient>
+    <linearGradient id="woodPlank" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7A16B"/>
+      <stop offset="100%" stop-color="#B07443"/>
+    </linearGradient>
+    <linearGradient id="topsoil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8F5B3C"/>
+      <stop offset="100%" stop-color="#74462E"/>
+    </linearGradient>
+    <linearGradient id="claySoil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D18858"/>
+      <stop offset="55%" stop-color="#C97A4B"/>
+      <stop offset="100%" stop-color="#A75E38"/>
+    </linearGradient>
+    <linearGradient id="pebbleBed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCC9AB"/>
+      <stop offset="100%" stop-color="#BFA687"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.46" r="0.72">
+      <stop offset="55%" stop-color="#3E3128" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3E3128" stop-opacity="0.2"/>
+    </radialGradient>
+    <linearGradient id="sunWash" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFF6DA" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#FFF6DA" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFF6DA" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- ============ FILTERS ============ -->
+    <filter id="softShadow" x="-30%" y="-30%" width="170%" height="170%">
+      <feDropShadow dx="-3" dy="8" stdDeviation="8" flood-color="#4A3526" flood-opacity="0.22"/>
+    </filter>
+    <filter id="tinyShadow" x="-30%" y="-30%" width="170%" height="170%">
+      <feDropShadow dx="-2" dy="4" stdDeviation="4" flood-color="#4A3526" flood-opacity="0.24"/>
+    </filter>
+    <filter id="cloudShadow" x="-25%" y="-25%" width="160%" height="170%">
+      <feDropShadow dx="4" dy="10" stdDeviation="10" flood-color="#8DA9B3" flood-opacity="0.22"/>
+    </filter>
+    <filter id="paperGrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.62" numOctaves="3" seed="14" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.24  0 0 0 0 0.19  0 0 0 0 0.15  0 0 0 0.085 0"/>
+    </filter>
+    <filter id="clayEdge" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="5" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="2.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+
+    <!-- ============ PATTERNS ============ -->
+    <pattern id="roofTiles" width="30" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(-4)">
+      <path d="M0 20 Q15 28 30 20 M-15 9 Q0 17 15 9 M15 9 Q30 17 45 9" fill="none" stroke="#A53E2B" stroke-opacity="0.42" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M8 2 Q15 0 22 2" fill="none" stroke="#F3A484" stroke-opacity="0.32" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M15 11 L15 19" fill="none" stroke="#B94B35" stroke-opacity="0.25" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="soilSpeck" width="34" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="8" r="2.1" fill="#5C3824" opacity="0.35"/>
+      <circle cx="24" cy="19" r="1.6" fill="#5C3824" opacity="0.28"/>
+      <circle cx="15" cy="24" r="1.2" fill="#D8A276" opacity="0.24"/>
+      <circle cx="30" cy="5" r="1.3" fill="#5C3824" opacity="0.22"/>
+    </pattern>
+    <pattern id="meadowSpeck" width="72" height="54" patternUnits="userSpaceOnUse">
+      <path d="M10 30 l-2 -7 M10 30 l3 -6 M46 14 l-2 -6 M46 14 l2 -5 M60 44 l-3 -7 M60 44 l2 -6" stroke="#6A9A54" stroke-opacity="0.34" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+      <circle cx="28" cy="40" r="1.4" fill="#F4E7B8" opacity="0.45"/>
+      <circle cx="66" cy="22" r="1.3" fill="#E9DDB0" opacity="0.4"/>
+    </pattern>
+
+    <!-- ============ REUSABLE MOTIFS ============ -->
+    <g id="cloudShape">
+      <path d="M-118 20 C-132 20 -140 10 -137 -2 C-134 -14 -122 -20 -108 -17 C-104 -40 -82 -54 -58 -50 C-44 -72 -12 -80 14 -66 C34 -84 72 -78 86 -52 C110 -55 130 -40 129 -18 C142 -13 146 4 136 15 C130 21 120 22 110 22 Z"
+            fill="url(#cloudFill)" stroke="#D8D2C4" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-104 12 C-70 20 -20 16 26 14 C66 13 96 17 122 12" fill="none" stroke="#E2DCCE" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+      <path d="M-82 -32 C-70 -48 -46 -51 -32 -42 M22 -55 C40 -66 62 -60 72 -45" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+    </g>
+
+    <g id="flowerCream">
+      <path d="M0 0 Q-1 -10 0 -19" stroke="#5E8F4A" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      <path d="M0 -10 Q-7 -14 -8 -8 Q-4 -6 0 -10 M0 -13 Q7 -17 8 -11 Q4 -9 0 -13" fill="#7AA860"/>
+      <g transform="translate(0,-21)">
+        <circle cx="0" cy="-5" r="4" fill="#FFF7E6" stroke="#3E3128" stroke-width="0.9"/>
+        <circle cx="5" cy="-1" r="4" fill="#FFF7E6" stroke="#3E3128" stroke-width="0.9"/>
+        <circle cx="3" cy="5" r="4" fill="#FFF7E6" stroke="#3E3128" stroke-width="0.9"/>
+        <circle cx="-3" cy="5" r="4" fill="#FFF7E6" stroke="#3E3128" stroke-width="0.9"/>
+        <circle cx="-5" cy="-1" r="4" fill="#FFF7E6" stroke="#3E3128" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.3" fill="#F2B632"/>
+      </g>
+    </g>
+    <g id="flowerCoral">
+      <path d="M0 0 Q2 -11 0 -20" stroke="#5E8F4A" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      <path d="M0 -11 Q-7 -15 -8 -9 Q-4 -7 0 -11" fill="#7AA860"/>
+      <g transform="translate(0,-22)">
+        <circle cx="0" cy="-5" r="4.2" fill="#E98C74" stroke="#3E3128" stroke-width="0.9"/>
+        <circle cx="5" cy="-1" r="4.2" fill="#E98C74" stroke="#3E3128" stroke-width="0.9"/>
+        <circle cx="3" cy="5" r="4.2" fill="#E98C74" stroke="#3E3128" stroke-width="0.9"/>
+        <circle cx="-3" cy="5" r="4.2" fill="#E98C74" stroke="#3E3128" stroke-width="0.9"/>
+        <circle cx="-5" cy="-1" r="4.2" fill="#E98C74" stroke="#3E3128" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.2" fill="#F7D97B"/>
+      </g>
+    </g>
+    <g id="flowerBlue">
+      <path d="M0 0 Q-2 -9 0 -17" stroke="#5E8F4A" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <g transform="translate(0,-19)">
+        <circle cx="0" cy="-4.5" r="3.8" fill="#9ACDD5" stroke="#3E3128" stroke-width="0.85"/>
+        <circle cx="4.5" cy="-1" r="3.8" fill="#9ACDD5" stroke="#3E3128" stroke-width="0.85"/>
+        <circle cx="2.8" cy="4.5" r="3.8" fill="#9ACDD5" stroke="#3E3128" stroke-width="0.85"/>
+        <circle cx="-2.8" cy="4.5" r="3.8" fill="#9ACDD5" stroke="#3E3128" stroke-width="0.85"/>
+        <circle cx="-4.5" cy="-1" r="3.8" fill="#9ACDD5" stroke="#3E3128" stroke-width="0.85"/>
+        <circle cx="0" cy="0" r="2.9" fill="#F6EEDC"/>
+      </g>
+    </g>
+    <g id="sprout">
+      <path d="M0 0 L0 -14" stroke="#4F8442" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M0 -10 C-10 -19 -17 -14 -14 -8 C-11 -3 -4 -5 0 -10 Z" fill="#7FB25C" stroke="#3E3128" stroke-width="1.2"/>
+      <path d="M0 -12 C9 -22 16 -17 13 -11 C10 -6 4 -7 0 -12 Z" fill="#96C46B" stroke="#3E3128" stroke-width="1.2"/>
+    </g>
+    <g id="grassTuft">
+      <path d="M0 0 Q-6 -11 -10 -13 M0 0 Q-2 -15 -1 -19 M0 0 Q5 -12 10 -15" fill="none" stroke="#659A4E" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M0 0 Q3 -9 6 -11" fill="none" stroke="#8DBB62" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="picket">
+      <path d="M-8 0 L-8 -40 L0 -51 L8 -40 L8 0 Z" fill="#FFF6E5" stroke="#3E3128" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-4 -38 L-4 -4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+    </g>
+    <g id="pebble">
+      <ellipse cx="0" cy="0" rx="13" ry="8" fill="#EDE0C8" stroke="#8A7056" stroke-width="1.5"/>
+      <path d="M-7 -2 Q-3 -5 3 -4" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.65"/>
+    </g>
+    <g id="bird">
+      <path d="M-11 0 Q-5 -7 0 -1 Q5 -7 11 0" fill="none" stroke="#3E3128" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- ==================== 1. MORNING SKY ==================== -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#sunGlow)"/>
+  <circle cx="248" cy="142" r="86" fill="url(#sunDisc)"/>
+  <circle cx="248" cy="142" r="38" fill="#FFF8E1" opacity="0.75"/>
+
+  <!-- soft subtle stage-20 rainbow -->
+  <g opacity="0.34" fill="none" stroke-linecap="round">
+    <path d="M782 390 A460 460 0 0 1 1578 390" stroke="#E4A38B" stroke-width="13"/>
+    <path d="M796 390 A446 446 0 0 1 1564 390" stroke="#F2D38C" stroke-width="13"/>
+    <path d="M810 390 A432 432 0 0 1 1550 390" stroke="#B4D5A7" stroke-width="13"/>
+    <path d="M824 390 A418 418 0 0 1 1536 390" stroke="#A1CFD7" stroke-width="13"/>
+    <path d="M838 390 A404 404 0 0 1 1522 390" stroke="#C9BBD9" stroke-width="13"/>
+  </g>
+
+  <!-- layered handcrafted clouds -->
+  <g filter="url(#cloudShadow)">
+    <use xlink:href="#cloudShape" transform="translate(255 196) scale(1.12)"/>
+    <use xlink:href="#cloudShape" transform="translate(668 128) scale(0.88)" opacity="0.95"/>
+    <use xlink:href="#cloudShape" transform="translate(1065 172) scale(0.72)" opacity="0.88"/>
+    <use xlink:href="#cloudShape" transform="translate(1450 118) scale(0.94)" opacity="0.9"/>
+    <use xlink:href="#cloudShape" transform="translate(430 288) scale(0.52)" opacity="0.62"/>
+    <use xlink:href="#cloudShape" transform="translate(1265 286) scale(0.48)" opacity="0.55"/>
+  </g>
+
+  <!-- birds -->
+  <g opacity="0.62">
+    <use xlink:href="#bird" transform="translate(1012 232) scale(0.95)"/>
+    <use xlink:href="#bird" transform="translate(1052 214) scale(0.72)"/>
+    <use xlink:href="#bird" transform="translate(1088 240) scale(0.8)"/>
+    <use xlink:href="#bird" transform="translate(1196 204) scale(0.62)"/>
+    <use xlink:href="#bird" transform="translate(1228 220) scale(0.48)"/>
+    <use xlink:href="#bird" transform="translate(520 208) scale(0.55)"/>
+  </g>
+
+  <!-- ==================== 2. LAYERED ROLLING HILLS ==================== -->
+  <g filter="url(#clayEdge)">
+    <!-- far misty ridge -->
+    <path d="M0 414 C110 376 205 366 320 392 C430 418 510 368 635 356 C760 344 850 396 970 388 C1100 380 1190 330 1310 340 C1430 350 1520 388 1600 372 L1600 900 L0 900 Z"
+          fill="url(#farHill)" stroke="#7EA490" stroke-width="2.2"/>
+    <path d="M0 414 C110 376 205 366 320 392 C430 418 510 368 635 356 C760 344 850 396 970 388 C1100 380 1190 330 1310 340 C1430 350 1520 388 1600 372"
+          fill="none" stroke="#F8F2DF" stroke-opacity="0.5" stroke-width="4"/>
+    <!-- mid sage hills with windmill knoll -->
+    <path d="M0 488 C120 452 240 456 370 478 C500 500 590 448 720 436 C850 424 930 470 1030 452 C1130 434 1190 356 1296 352 C1405 348 1505 402 1600 420 L1600 900 L0 900 Z"
+          fill="url(#midHill)" stroke="#628A55" stroke-width="2.4"/>
+    <path d="M0 488 C120 452 240 456 370 478 C500 500 590 448 720 436 C850 424 930 470 1030 452 C1130 434 1190 356 1296 352 C1405 348 1505 402 1600 420"
+          fill="none" stroke="#DCE8B2" stroke-opacity="0.55" stroke-width="4"/>
+    <!-- near meadow shelf -->
+    <path d="M0 560 C110 538 210 548 310 566 C420 586 520 552 650 548 C770 545 855 578 970 562 C1090 545 1170 520 1290 528 C1410 536 1510 560 1600 550 L1600 900 L0 900 Z"
+          fill="url(#meadow)" stroke="#5F8C4E" stroke-width="2.6"/>
+    <path d="M0 560 C110 538 210 548 310 566 C420 586 520 552 650 548 C770 545 855 578 970 562 C1090 545 1170 520 1290 528 C1410 536 1510 560 1600 550"
+          fill="none" stroke="#D9E9A8" stroke-opacity="0.6" stroke-width="4"/>
+    <path d="M0 560 C110 538 210 548 310 566 C420 586 520 552 650 548 C770 545 855 578 970 562 C1090 545 1170 520 1290 528 C1410 536 1510 560 1600 550 L1600 900 L0 900 Z"
+          fill="url(#meadowSpeck)" opacity="0.85"/>
+  </g>
+
+  <!-- distant little hillside trees -->
+  <g opacity="0.72">
+    <g transform="translate(760 438) scale(0.42)">
+      <rect x="-5" y="-18" width="10" height="28" rx="3" fill="#8A5D3B"/>
+      <circle cx="0" cy="-28" r="22" fill="#79A66A"/>
+    </g>
+    <g transform="translate(796 444) scale(0.34)">
+      <rect x="-5" y="-18" width="10" height="28" rx="3" fill="#8A5D3B"/>
+      <circle cx="0" cy="-28" r="22" fill="#8DB878"/>
+    </g>
+    <g transform="translate(1480 456) scale(0.38)">
+      <rect x="-5" y="-18" width="10" height="28" rx="3" fill="#8A5D3B"/>
+      <circle cx="0" cy="-28" r="22" fill="#7EA968"/>
+    </g>
+  </g>
+
+  <!-- ==================== 3. WINDMILL ON THE HILL ==================== -->
+  <g transform="translate(1294 358)" filter="url(#softShadow)">
+    <ellipse cx="0" cy="2" rx="46" ry="11" fill="#4E6D43" opacity="0.28"/>
+    <!-- tapered tower -->
+    <path d="M-38 0 C-32 -40 -24 -82 -20 -116 L20 -116 C24 -82 32 -40 38 0 Z"
+          fill="url(#cottageWall)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M4 -116 C8 -78 14 -40 20 0 L38 0 C32 -40 24 -82 20 -116 Z" fill="#E5CFAD" opacity="0.8"/>
+    <!-- horizontal wood bands -->
+    <path d="M-34 -34 Q0 -30 34 -34 M-27 -74 Q0 -71 27 -74" fill="none" stroke="#B98D62" stroke-width="2.4" opacity="0.65"/>
+    <!-- door & window -->
+    <path d="M-11 0 L-11 -26 Q0 -34 11 -26 L11 0 Z" fill="#A75E38" stroke="#3E3128" stroke-width="2.4"/>
+    <circle cx="0" cy="-58" r="10" fill="url(#glass)" stroke="#3E3128" stroke-width="2.2"/>
+    <path d="M0 -68 L0 -48 M-10 -58 L10 -58" stroke="#3E3128" stroke-width="1.4"/>
+    <!-- cap -->
+    <path d="M-28 -114 C-26 -138 -12 -152 0 -154 C12 -152 26 -138 28 -114 Z"
+          fill="url(#roofLeft)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-24 -124 Q0 -128 24 -124" fill="none" stroke="#F09B7A" stroke-width="2" opacity="0.6"/>
+    <!-- rotating blades, tilted 18 degrees -->
+    <g transform="translate(0 -118) rotate(18)">
+      <g stroke="#3E3128" stroke-width="2.4" stroke-linejoin="round">
+        <g transform="rotate(0)">
+          <path d="M-4 -8 L4 -8 L3 -92 L-3 -92 Z" fill="#B07443"/>
+          <path d="M3 -26 L20 -30 L18 -84 L3 -86 Z" fill="#FBEBD0"/>
+          <path d="M11 -28 L11 -85" stroke="#B98D62" stroke-width="1.5"/>
+        </g>
+        <g transform="rotate(90)">
+          <path d="M-4 -8 L4 -8 L3 -92 L-3 -92 Z" fill="#B07443"/>
+          <path d="M3 -26 L20 -30 L18 -84 L3 -86 Z" fill="#F6E5C6"/>
+          <path d="M11 -28 L11 -85" stroke="#B98D62" stroke-width="1.5"/>
+        </g>
+        <g transform="rotate(180)">
+          <path d="M-4 -8 L4 -8 L3 -92 L-3 -92 Z" fill="#B07443"/>
+          <path d="M3 -26 L20 -30 L18 -84 L3 -86 Z" fill="#FBEBD0"/>
+          <path d="M11 -28 L11 -85" stroke="#B98D62" stroke-width="1.5"/>
+        </g>
+        <g transform="rotate(270)">
+          <path d="M-4 -8 L4 -8 L3 -92 L-3 -92 Z" fill="#B07443"/>
+          <path d="M3 -26 L20 -30 L18 -84 L3 -86 Z" fill="#F6E5C6"/>
+          <path d="M11 -28 L11 -85" stroke="#B98D62" stroke-width="1.5"/>
+        </g>
+      </g>
+      <circle cx="0" cy="0" r="9" fill="#D25C42" stroke="#3E3128" stroke-width="2.4"/>
+      <circle cx="-2" cy="-2" r="3" fill="#F2B632"/>
+    </g>
+  </g>
+
+  <!-- ==================== 4. RIVER, DAM & WATERWHEEL ==================== -->
+  <!-- river cut bank shadow -->
+  <path d="M1196 386 C1096 418 996 462 916 506 C856 544 796 588 738 644 C696 686 656 734 616 782 L698 782 C738 735 778 695 828 650 C888 600 953 560 1018 522 C1088 486 1166 452 1238 442 Z"
+        fill="#5D8B68" opacity="0.6"/>
+  <!-- main water ribbon -->
+  <path d="M1200 390 C1100 422 1000 466 920 510 C860 548 800 592 742 648 C700 690 660 738 620 782 L690 782 C730 735 770 695 820 650 C880 600 945 560 1010 522 C1080 486 1160 452 1232 442 Z"
+        fill="url(#riverWater)" stroke="#356F79" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- water texture ribbons -->
+  <g fill="none" stroke-linecap="round" opacity="0.76">
+    <path d="M1188 408 C1088 440 990 482 914 526 C854 564 796 606 744 660 C706 700 672 742 646 774" stroke="#B5E2DF" stroke-width="5"/>
+    <path d="M1216 428 C1122 456 1042 494 976 532 C910 570 854 608 804 652 C758 694 722 730 684 774" stroke="#DDF3EA" stroke-width="2.6" stroke-dasharray="38 22 14 26"/>
+    <path d="M1070 478 C1044 490 1026 498 1004 510 M944 556 C920 568 902 580 880 594 M808 654 C786 668 768 682 748 698" stroke="#EDF8F0" stroke-width="2.8"/>
+  </g>
+  <!-- sparkles -->
+  <g fill="#FFF9E8" opacity="0.92">
+    <path d="M1030 496 l3.5 -8 3.5 8 8 3.5 -8 3.5 -3.5 8 -3.5 -8 -8 -3.5 Z"/>
+    <path d="M866 614 l2.5 -6 2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 Z"/>
+    <path d="M726 700 l3 -7 3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 Z"/>
+  </g>
+
+  <!-- little stone dam + waterwheel upstream -->
+  <g transform="translate(1206 418)" filter="url(#tinyShadow)">
+    <!-- spilling water lip -->
+    <path d="M-24 4 C-12 18 8 20 24 6 L22 20 C6 30 -12 28 -26 16 Z" fill="#DDF3EE" opacity="0.9"/>
+    <g fill="none" stroke="#FFF9EC" stroke-width="2.5" stroke-linecap="round" opacity="0.9">
+      <path d="M-16 12 Q-14 24 -10 31 M-4 16 Q-2 28 2 35 M10 15 Q12 26 16 32"/>
+    </g>
+    <!-- curved stone wall -->
+    <path d="M-34 -8 Q0 -20 34 -6 L30 14 Q0 2 -30 14 Z" fill="#C6B79D" stroke="#3E3128" stroke-width="2.6" stroke-linejoin="round"/>
+    <g stroke="#8E7E67" stroke-width="1.6" fill="none" opacity="0.8">
+      <path d="M-18 -14 L-16 9 M-2 -17 L-1 6 M15 -14 L13 9"/>
+      <path d="M-32 2 Q0 -9 32 3"/>
+    </g>
+    <ellipse cx="-12" cy="-5" rx="7" ry="4.5" fill="#DFD3BC" stroke="#8E7E67" stroke-width="1.2"/>
+    <ellipse cx="10" cy="-7" rx="8" ry="5" fill="#E3D8C2" stroke="#8E7E67" stroke-width="1.2"/>
+    <!-- waterwheel -->
+    <g transform="translate(-24 16)">
+      <circle cx="0" cy="0" r="27" fill="none" stroke="#A76F42" stroke-width="6"/>
+      <circle cx="0" cy="0" r="27" fill="none" stroke="#3E3128" stroke-width="2"/>
+      <circle cx="0" cy="0" r="19" fill="none" stroke="#B88150" stroke-width="2.6"/>
+      <g stroke="#8E5C36" stroke-width="4" stroke-linecap="round">
+        <path d="M0 -27 L0 27 M-27 0 L27 0 M-19 -19 L19 19 M-19 19 L19 -19"/>
+      </g>
+      <g fill="#C88F57" stroke="#3E3128" stroke-width="1.4">
+        <rect x="-5" y="-34" width="10" height="8" rx="2"/>
+        <rect x="-5" y="26" width="10" height="8" rx="2"/>
+        <rect x="-34" y="-5" width="8" height="10" rx="2"/>
+        <rect x="26" y="-5" width="8" height="10" rx="2"/>
+      </g>
+      <circle cx="0" cy="0" r="6" fill="#3E3128"/>
+      <circle cx="-1.5" cy="-1.5" r="2" fill="#F2B632"/>
+    </g>
+    <!-- splash dots -->
+    <g fill="#FFF9EC" opacity="0.85">
+      <circle cx="-50" cy="26" r="3"/><circle cx="-36" cy="36" r="2.4"/><circle cx="-12" cy="38" r="2"/>
+    </g>
+  </g>
+
+  <!-- ==================== 5. DIRT ROAD WITH TIRE TRACKS ==================== -->
+  <!-- road intentionally split at the bridge so river water stays visible on both sides -->
+  <g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M-10 708 C140 692 280 678 420 662 C560 646 670 634 799 609" stroke="#8D6342" stroke-width="68" opacity="0.22"/>
+      <path d="M-10 702 C140 686 280 672 420 656 C560 640 670 628 799 603" stroke="#C58E5E" stroke-width="58"/>
+      <path d="M-10 698 C140 682 280 668 420 652 C560 636 670 624 799 599" stroke="url(#roadFill)" stroke-width="48"/>
+      <path d="M971 547 C1100 542 1230 556 1360 576 C1460 590 1530 602 1610 616" stroke="#8D6342" stroke-width="68" opacity="0.22"/>
+      <path d="M971 541 C1100 536 1230 550 1360 570 C1460 584 1530 596 1610 610" stroke="#C58E5E" stroke-width="58"/>
+      <path d="M971 537 C1100 532 1230 546 1360 566 C1460 580 1530 592 1610 606" stroke="url(#roadFill)" stroke-width="48"/>
+    </g>
+    <!-- twin tire tracks -->
+    <g fill="none" stroke="#A75E38" stroke-width="4" stroke-linecap="round" stroke-dasharray="22 9 40 12" opacity="0.5">
+      <path d="M-10 684 C140 668 280 654 420 638 C560 622 670 610 799 585"/>
+      <path d="M-10 712 C140 696 280 682 420 666 C560 650 670 638 799 613"/>
+      <path d="M971 523 C1100 518 1230 532 1360 552 C1460 566 1530 578 1610 592"/>
+      <path d="M971 551 C1100 546 1230 560 1360 580 C1460 594 1530 606 1610 620"/>
+    </g>
+    <!-- small road pebbles -->
+    <g fill="#B78052" opacity="0.75">
+      <ellipse cx="264" cy="669" rx="5" ry="2.6"/><ellipse cx="502" cy="641" rx="4" ry="2.2"/>
+      <ellipse cx="742" cy="622" rx="5" ry="2.6"/><ellipse cx="1108" cy="536" rx="4" ry="2.2"/>
+      <ellipse cx="1408" cy="582" rx="5" ry="2.5"/>
+    </g>
+  </g>
+
+  <!-- ==================== 6. WOODEN BRIDGE ==================== -->
+  <g transform="translate(885 578) rotate(-20)" filter="url(#softShadow)">
+    <!-- trestle legs into the river -->
+    <g fill="#8E5C36" stroke="#3E3128" stroke-width="2.4" stroke-linejoin="round">
+      <path d="M-66 12 L-58 54 L-48 54 L-50 12 Z"/>
+      <path d="M56 12 L64 54 L74 54 L70 12 Z"/>
+      <path d="M-6 12 L-4 48 L6 48 L8 12 Z"/>
+    </g>
+    <path d="M-56 40 L60 40" stroke="#6E4528" stroke-width="4" stroke-linecap="round"/>
+    <!-- arch underside -->
+    <path d="M-84 2 Q0 22 84 2 L84 16 Q0 34 -84 16 Z" fill="#9E663D" stroke="#3E3128" stroke-width="2.6"/>
+    <!-- deck with planks -->
+    <path d="M-88 -14 Q0 -22 88 -14 L88 8 Q0 16 -88 8 Z" fill="url(#woodPlank)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <g stroke="#8A562E" stroke-width="1.6" opacity="0.8">
+      <path d="M-70 -17 L-70 11 M-52 -19 L-52 13 M-34 -20 L-34 14 M-16 -21 L-16 15 M2 -21 L2 15 M20 -20 L20 14 M38 -19 L38 13 M56 -17 L56 11 M74 -15 L74 9"/>
+    </g>
+    <!-- back rail -->
+    <path d="M-84 -18 L-84 -50 Q0 -58 84 -50 L84 -18" fill="none" stroke="#B07443" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-84 -46 Q0 -54 84 -46" fill="none" stroke="#3E3128" stroke-width="2"/>
+    <g stroke="#A86C3E" stroke-width="4" stroke-linecap="round">
+      <path d="M-70 -18 L-70 -48 M-42 -20 L-42 -52 M-14 -21 L-14 -54 M14 -21 L14 -54 M42 -20 L42 -52 M70 -18 L70 -48"/>
+    </g>
+    <!-- front rail posts -->
+    <g stroke="#8E5C36" stroke-width="5" stroke-linecap="round">
+      <path d="M-82 6 L-82 -24 M-42 12 L-42 -18 M0 14 L0 -16 M42 12 L42 -18 M82 6 L82 -24"/>
+    </g>
+    <path d="M-82 -20 Q0 -12 82 -20" fill="none" stroke="#D7A16B" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M-82 -20 Q0 -12 82 -20" fill="none" stroke="#3E3128" stroke-width="1.8"/>
+  </g>
+
+  <!-- ==================== 7. GARDEN & PICKET FENCE ==================== -->
+  <g transform="translate(-40 0)">
+  <!-- tilled garden bed -->
+  <g transform="translate(0 0)">
+    <path d="M235 650 C280 632 360 626 445 632 L450 694 C370 700 290 702 232 690 Z" fill="#A75E38" stroke="#3E3128" stroke-width="2.4"/>
+    <g fill="none" stroke="#C97A4B" stroke-width="8" stroke-linecap="round" opacity="0.9">
+      <path d="M250 652 Q340 638 434 646"/>
+      <path d="M246 668 Q340 654 438 662"/>
+      <path d="M244 684 Q340 670 440 678"/>
+    </g>
+    <g fill="none" stroke="#74462E" stroke-width="2" stroke-linecap="round" opacity="0.55">
+      <path d="M250 657 Q340 643 434 651"/>
+      <path d="M246 673 Q340 659 438 667"/>
+      <path d="M244 689 Q340 675 440 683"/>
+    </g>
+    <use xlink:href="#sprout" transform="translate(282 650) scale(0.88)"/>
+    <use xlink:href="#sprout" transform="translate(325 645) scale(0.95)"/>
+    <use xlink:href="#sprout" transform="translate(370 644) scale(0.86)"/>
+    <use xlink:href="#sprout" transform="translate(414 647) scale(0.92)"/>
+    <use xlink:href="#sprout" transform="translate(276 667) scale(0.9)"/>
+    <use xlink:href="#sprout" transform="translate(320 662) scale(0.84)"/>
+    <use xlink:href="#sprout" transform="translate(365 660) scale(0.96)"/>
+    <use xlink:href="#sprout" transform="translate(408 663) scale(0.88)"/>
+    <use xlink:href="#sprout" transform="translate(290 684) scale(0.85)"/>
+    <use xlink:href="#sprout" transform="translate(340 679) scale(0.92)"/>
+    <use xlink:href="#sprout" transform="translate(390 680) scale(0.86)"/>
+  </g>
+
+  <!-- ==================== 8. COTTAGE ==================== -->
+  <g filter="url(#softShadow)">
+    <!-- contact shadow -->
+    <ellipse cx="474" cy="614" rx="146" ry="18" fill="#4D6E43" opacity="0.28"/>
+    <!-- right side wall -->
+    <path d="M530 496 L612 474 L612 588 L530 610 Z" fill="url(#cottageSide)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <!-- front gable wall -->
+    <path d="M348 610 L348 496 L440 422 L530 496 L530 610 Z" fill="url(#cottageWall)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <!-- subtle plaster texture -->
+    <g fill="#E9D3B0" opacity="0.45">
+      <circle cx="378" cy="534" r="3"/><circle cx="496" cy="556" r="2.5"/><circle cx="405" cy="585" r="2"/>
+      <circle cx="572" cy="540" r="2.6"/><circle cx="590" cy="570" r="2"/>
+    </g>
+    <!-- stone foundation -->
+    <path d="M348 594 L530 594 L530 610 L348 610 Z M530 594 L612 573 L612 588 L530 610 Z"
+          fill="#C4B49A" stroke="#3E3128" stroke-width="2.2"/>
+    <g fill="none" stroke="#8A7B65" stroke-width="1.6">
+      <path d="M374 594 L374 610 M404 594 L404 610 M436 594 L436 610 M468 594 L468 610 M500 594 L500 610"/>
+      <path d="M556 586 L558 600 M584 579 L586 592"/>
+    </g>
+    <!-- right roof plane -->
+    <path d="M440 404 L528 386 L626 466 L538 488 Z" fill="url(#roofRight)" stroke="#3E3128" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M440 404 L528 386 L626 466 L538 488 Z" fill="url(#roofTiles)" opacity="0.7"/>
+    <!-- left/front roof plane -->
+    <path d="M326 504 L440 404 L528 386 L414 486 Z" fill="url(#roofLeft)" stroke="#3E3128" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M326 504 L440 404 L528 386 L414 486 Z" fill="url(#roofTiles)"/>
+    <!-- ridge cap -->
+    <path d="M440 404 L528 386" fill="none" stroke="#F09B7A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M440 404 L528 386" fill="none" stroke="#3E3128" stroke-width="2"/>
+    <!-- eave trim -->
+    <path d="M326 504 L414 486" stroke="#8E3C2B" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M538 488 L626 466" stroke="#8E3C2B" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- chimney + smoke -->
+    <g>
+      <path d="M546 414 L546 368 L574 362 L574 408 Z" fill="#D8B48D" stroke="#3E3128" stroke-width="2.8" stroke-linejoin="round"/>
+      <path d="M541 366 L579 359 L580 369 L542 376 Z" fill="#C97A4B" stroke="#3E3128" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M553 361 L553 397 M565 359 L565 395" stroke="#B98D62" stroke-width="1.4" opacity="0.7"/>
+      <g fill="none" stroke="#FFF9EC" stroke-width="6" stroke-linecap="round" opacity="0.62">
+        <path d="M560 350 C550 337 566 328 558 314"/>
+        <path d="M570 342 C578 330 570 320 578 307"/>
+      </g>
+    </g>
+    <!-- front arched door -->
+    <path d="M396 610 L396 548 Q422 522 448 548 L448 610 Z" fill="#A75E38" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M408 610 L408 544 M422 610 L422 538 M436 610 L436 544" stroke="#7D4325" stroke-width="1.8" opacity="0.7"/>
+    <path d="M396 574 L448 574" stroke="#7D4325" stroke-width="2.4"/>
+    <circle cx="438" cy="584" r="3.4" fill="#F2B632" stroke="#3E3128" stroke-width="1.2"/>
+    <!-- front window with flowerbox -->
+    <g transform="translate(484 528)">
+      <rect x="-24" y="-24" width="48" height="48" rx="7" fill="#FFF6E5" stroke="#3E3128" stroke-width="2.8"/>
+      <rect x="-18" y="-18" width="36" height="36" rx="4" fill="url(#glass)" stroke="#3E3128" stroke-width="2"/>
+      <path d="M0 -18 L0 18 M-18 0 L18 0" stroke="#3E3128" stroke-width="2"/>
+      <path d="M-14 -14 L-4 -14 L-14 -3 Z" fill="#FFFFFF" opacity="0.55"/>
+      <path d="M-25 24 L25 24 L21 34 L-21 34 Z" fill="#B07443" stroke="#3E3128" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="-13" cy="22" r="5" fill="#E98C74"/><circle cx="0" cy="20" r="5" fill="#FFF7E6"/><circle cx="13" cy="22" r="5" fill="#F2B632"/>
+      <path d="M-20 23 Q-17 14 -10 18 M-4 21 Q0 12 5 18 M10 21 Q16 13 20 20" fill="none" stroke="#6FA259" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <!-- side window -->
+    <g transform="translate(570 526)">
+      <path d="M-18 -20 L18 -28 L18 16 L-18 24 Z" fill="#FFF6E5" stroke="#3E3128" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M-13 -15 L13 -22 L13 11 L-13 18 Z" fill="url(#glass)" stroke="#3E3128" stroke-width="1.8"/>
+      <path d="M0 -18 L0 14 M-13 -2 L13 -5" stroke="#3E3128" stroke-width="1.8"/>
+    </g>
+    <!-- gable round attic window -->
+    <g transform="translate(440 470)">
+      <circle cx="0" cy="0" r="14" fill="#FFF6E5" stroke="#3E3128" stroke-width="2.6"/>
+      <circle cx="0" cy="0" r="9.5" fill="url(#glass)" stroke="#3E3128" stroke-width="1.8"/>
+      <path d="M0 -9.5 L0 9.5 M-9.5 0 L9.5 0" stroke="#3E3128" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- white picket fence around cottage & garden -->
+  <g filter="url(#tinyShadow)">
+    <!-- rails -->
+    <path d="M225 646 L448 660 M505 660 L650 646 M225 622 L340 612 M650 622 L650 646"
+          fill="none" stroke="#E9DCC3" stroke-width="6" stroke-linecap="round"/>
+    <path d="M225 646 L448 660 M505 660 L650 646 M225 622 L340 612"
+          fill="none" stroke="#3E3128" stroke-width="1.4" opacity="0.6"/>
+    <use xlink:href="#picket" transform="translate(225 652) scale(0.78)"/>
+    <use xlink:href="#picket" transform="translate(255 654) scale(0.78)"/>
+    <use xlink:href="#picket" transform="translate(285 656) scale(0.78)"/>
+    <use xlink:href="#picket" transform="translate(315 658) scale(0.78)"/>
+    <use xlink:href="#picket" transform="translate(345 660) scale(0.78)"/>
+    <use xlink:href="#picket" transform="translate(375 661) scale(0.78)"/>
+    <use xlink:href="#picket" transform="translate(405 662) scale(0.78)"/>
+    <use xlink:href="#picket" transform="translate(435 663) scale(0.78)"/>
+    <!-- gate posts -->
+    <rect x="452" y="618" width="12" height="50" rx="3" fill="#FFF6E5" stroke="#3E3128" stroke-width="2.2"/>
+    <rect x="492" y="618" width="12" height="50" rx="3" fill="#FFF6E5" stroke="#3E3128" stroke-width="2.2"/>
+    <path d="M464 646 L492 646 M464 632 L492 632" stroke="#FFF6E5" stroke-width="5" stroke-linecap="round"/>
+    <use xlink:href="#picket" transform="translate(522 662) scale(0.78)"/>
+    <use xlink:href="#picket" transform="translate(552 660) scale(0.78)"/>
+    <use xlink:href="#picket" transform="translate(582 657) scale(0.78)"/>
+    <use xlink:href="#picket" transform="translate(612 653) scale(0.78)"/>
+    <use xlink:href="#picket" transform="translate(642 649) scale(0.78)"/>
+    <!-- side returns -->
+    <use xlink:href="#picket" transform="translate(225 624) scale(0.72)"/>
+    <use xlink:href="#picket" transform="translate(205 628) scale(0.72)"/>
+    <use xlink:href="#picket" transform="translate(656 630) scale(0.72)"/>
+    <use xlink:href="#picket" transform="translate(656 610) scale(0.72)"/>
+  </g>
+  </g>
+
+  <!-- ==================== 9. APPLE TREES ==================== -->
+  <g id="appleTreeLarge" filter="url(#softShadow)" transform="translate(196 626)">
+    <ellipse cx="0" cy="2" rx="54" ry="12" fill="#4E6D43" opacity="0.28"/>
+    <path d="M-11 2 C-10 -30 -14 -62 -9 -88 L9 -88 C13 -60 11 -28 13 2 Z" fill="#A76F42" stroke="#3E3128" stroke-width="2.8"/>
+    <path d="M-3 0 C-3 -30 -5 -60 -2 -86" stroke="#C68B56" stroke-width="3" opacity="0.6" fill="none"/>
+    <path d="M-2 -64 Q-24 -78 -34 -86 M4 -70 Q26 -84 36 -90" fill="none" stroke="#8E5C36" stroke-width="7" stroke-linecap="round"/>
+    <g stroke="#3E3128" stroke-width="2.6" stroke-linejoin="round">
+      <path d="M-54 -96 C-68 -112 -62 -138 -40 -146 C-34 -170 -4 -180 16 -164 C40 -176 68 -156 64 -130 C78 -114 66 -88 46 -86 C32 -68 2 -68 -10 -80 C-34 -76 -50 -82 -54 -96 Z"
+            fill="#6FA259"/>
+      <path d="M-42 -118 C-40 -146 -8 -162 14 -150 C34 -162 58 -142 52 -120 C40 -104 8 -98 -14 -106 C-30 -100 -42 -106 -42 -118 Z"
+            fill="#89B86A"/>
+      <path d="M-26 -134 C-18 -152 6 -158 22 -146 C14 -136 -8 -128 -26 -134 Z" fill="#A9C973" stroke="none" opacity="0.75"/>
+    </g>
+    <!-- apples -->
+    <g stroke="#3E3128" stroke-width="1.4">
+      <circle cx="-36" cy="-112" r="8" fill="#D25C42"/>
+      <circle cx="-6" cy="-146" r="8.5" fill="#E06A50"/>
+      <circle cx="30" cy="-130" r="8" fill="#D25C42"/>
+      <circle cx="46" cy="-102" r="7.5" fill="#E06A50"/>
+      <circle cx="6" cy="-96" r="8" fill="#D25C42"/>
+      <circle cx="-20" cy="-88" r="7" fill="#E06A50"/>
+    </g>
+    <g fill="#FFF3DC" opacity="0.7">
+      <circle cx="-39" cy="-115" r="2.2"/><circle cx="-9" cy="-149" r="2.2"/>
+      <circle cx="27" cy="-133" r="2.2"/><circle cx="3" cy="-99" r="2.2"/>
+    </g>
+    <g fill="#6FA259">
+      <path d="M-34 -121 q5 -5 9 -2 q-4 4 -9 2 Z"/><path d="M-4 -155 q5 -5 9 -2 q-4 4 -9 2 Z"/>
+      <path d="M32 -139 q5 -5 9 -2 q-4 4 -9 2 Z"/>
+    </g>
+  </g>
+
+  <g transform="translate(704 574) scale(0.82)" filter="url(#softShadow)">
+    <use xlink:href="#appleTreeLarge" transform="translate(-196 -626)"/>
+  </g>
+
+  <g transform="translate(1408 600) scale(0.9)" filter="url(#softShadow)">
+    <use xlink:href="#appleTreeLarge" transform="translate(-196 -626)"/>
+  </g>
+
+  <!-- ==================== 10. BUNTING ==================== -->
+  <g stroke="#3E3128" stroke-width="1.6" fill="none" opacity="0.85">
+    <path d="M216 494 Q260 526 304 486"/>
+    <path d="M702 466 Q760 506 818 512"/>
+    <path d="M1156 482 Q1264 522 1368 486"/>
+  </g>
+  <g stroke="#3E3128" stroke-width="1.2" stroke-linejoin="round">
+    <!-- string 1 -->
+    <path d="M230 503 L246 509 L237 524 Z" fill="#D25C42"/>
+    <path d="M254 511 L270 514 L261 530 Z" fill="#F2B632"/>
+    <path d="M278 514 L294 513 L285 530 Z" fill="#4B9EA8"/>
+    <path d="M302 510 L318 505 L309 522 Z" fill="#FFF6E5"/>
+    <!-- string 2 -->
+    <path d="M722 478 L740 486 L729 502 Z" fill="#F2B632"/>
+    <path d="M750 490 L768 496 L757 512 Z" fill="#E8732A"/>
+    <path d="M778 499 L796 504 L786 520 Z" fill="#FFF6E5"/>
+    <path d="M806 505 L822 508 L813 524 Z" fill="#4B9EA8"/>
+    <!-- string 3 -->
+    <path d="M1182 492 L1200 499 L1189 515 Z" fill="#E8732A"/>
+    <path d="M1212 502 L1230 508 L1219 524 Z" fill="#FFF6E5"/>
+    <path d="M1242 510 L1260 513 L1250 530 Z" fill="#F2B632"/>
+    <path d="M1272 513 L1290 513 L1281 530 Z" fill="#D25C42"/>
+    <path d="M1302 512 L1320 508 L1311 526 Z" fill="#4B9EA8"/>
+    <path d="M1332 505 L1350 498 L1342 516 Z" fill="#F2B632"/>
+  </g>
+
+  <!-- ==================== 11. CONSTRUCTION VEHICLES ==================== -->
+  <!-- A. YELLOW BULLDOZER (pushes final soil mound) -->
+  <g transform="translate(700 654)" filter="url(#softShadow)">
+    <ellipse cx="0" cy="3" rx="98" ry="13" fill="#4A3526" opacity="0.26"/>
+    <!-- dirt mound being pushed -->
+    <path d="M84 -2 C98 -26 126 -30 146 -14 C156 -6 162 -2 164 2 L84 2 Z" fill="#C97A4B" stroke="#3E3128" stroke-width="2.4"/>
+    <path d="M104 -12 Q124 -22 142 -12" fill="none" stroke="#E0A070" stroke-width="3" stroke-linecap="round"/>
+    <!-- rubber tracked undercarriage -->
+    <rect x="-82" y="-42" width="152" height="42" rx="21" fill="url(#rubber)" stroke="#3E3128" stroke-width="3"/>
+    <g fill="#6B5B4C" stroke="#3E3128" stroke-width="1.2">
+      <circle cx="-60" cy="-20" r="12"/><circle cx="-28" cy="-20" r="12"/>
+      <circle cx="4" cy="-20" r="12"/><circle cx="36" cy="-20" r="12"/>
+    </g>
+    <g fill="#C9B39A">
+      <circle cx="-60" cy="-20" r="4.5"/><circle cx="-28" cy="-20" r="4.5"/>
+      <circle cx="4" cy="-20" r="4.5"/><circle cx="36" cy="-20" r="4.5"/>
+    </g>
+    <g stroke="#8B7865" stroke-width="3.2" stroke-linecap="round">
+      <path d="M-70 -39 L-70 -34 M-52 -39 L-52 -34 M-34 -39 L-34 -34 M-16 -39 L-16 -34 M2 -39 L2 -34 M20 -39 L20 -34 M38 -39 L38 -34 M56 -39 L56 -34"/>
+      <path d="M-70 -4 L-70 0 M-52 -4 L-52 0 M-34 -4 L-34 0 M-16 -4 L-16 0 M2 -4 L2 0 M20 -4 L20 0 M38 -4 L38 0 M56 -4 L56 0"/>
+    </g>
+    <!-- yellow engine hood -->
+    <path d="M-76 -44 L-76 -82 Q-76 -94 -62 -94 L-8 -94 Q4 -94 6 -82 L10 -44 Z"
+          fill="url(#yellowPaint)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-68 -88 L-16 -88" stroke="#FFE49D" stroke-width="3.2" stroke-linecap="round" opacity="0.8"/>
+    <g stroke="#C88B1C" stroke-width="2" stroke-linecap="round">
+      <path d="M-66 -76 L-20 -76 M-66 -68 L-20 -68 M-66 -60 L-20 -60"/>
+    </g>
+    <!-- exhaust + puffs -->
+    <path d="M-58 -94 L-58 -116" stroke="#3E3128" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-58 -114 L-58 -118" stroke="#8E7C68" stroke-width="8" stroke-linecap="round"/>
+    <g fill="#FFF9EC" opacity="0.72">
+      <circle cx="-62" cy="-128" r="7"/><circle cx="-74" cy="-140" r="9"/><circle cx="-90" cy="-148" r="7"/>
+    </g>
+    <!-- cab with kid driver -->
+    <path d="M-2 -44 L-2 -112 Q-2 -122 10 -122 L50 -122 Q58 -122 58 -112 L58 -44 Z"
+          fill="url(#yellowPaint)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M6 -112 L46 -112 L46 -66 L6 -66 Z" fill="url(#glass)" stroke="#3E3128" stroke-width="2.6"/>
+    <path d="M10 -108 L22 -108 L10 -94 Z" fill="#FFFFFF" opacity="0.55"/>
+    <!-- driver -->
+    <circle cx="28" cy="-86" r="11" fill="#F3C9A0" stroke="#3E3128" stroke-width="1.8"/>
+    <path d="M16 -96 Q28 -112 40 -96 Z" fill="#F2B632" stroke="#3E3128" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M14 -96 L42 -96" stroke="#3E3128" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="32" cy="-85" r="1.5" fill="#3E3128"/>
+    <path d="M28 -82 Q32 -79 35 -82" fill="none" stroke="#3E3128" stroke-width="1.3" stroke-linecap="round"/>
+    <!-- amber beacon -->
+    <rect x="22" y="-132" width="14" height="10" rx="4" fill="#F2A632" stroke="#3E3128" stroke-width="2"/>
+    <circle cx="29" cy="-134" r="12" fill="#FFD97A" opacity="0.28"/>
+    <!-- blade arms & curved blade -->
+    <path d="M54 -54 L92 -44 M52 -28 L90 -34" stroke="#B87C1A" stroke-width="7" stroke-linecap="round"/>
+    <path d="M54 -54 L92 -44 M52 -28 L90 -34" stroke="#3E3128" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+    <path d="M88 -56 Q102 -50 100 -32 L94 0 Q84 2 78 -4 L84 -36 Q84 -48 88 -56 Z"
+          fill="url(#yellowPaint)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M78 -4 L94 0" stroke="#8E6A2A" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- B. ORANGE EXCAVATOR (boom resting on soil pocket) -->
+  <g transform="translate(1120 578)" filter="url(#softShadow)">
+    <ellipse cx="0" cy="3" rx="74" ry="11" fill="#4A3526" opacity="0.26"/>
+    <!-- tracks -->
+    <rect x="-62" y="-34" width="124" height="34" rx="17" fill="url(#rubber)" stroke="#3E3128" stroke-width="3"/>
+    <g fill="#6B5B4C" stroke="#3E3128" stroke-width="1.2">
+      <circle cx="-42" cy="-16" r="10"/><circle cx="-14" cy="-16" r="10"/>
+      <circle cx="14" cy="-16" r="10"/><circle cx="42" cy="-16" r="10"/>
+    </g>
+    <g fill="#C9B39A"><circle cx="-42" cy="-16" r="4"/><circle cx="-14" cy="-16" r="4"/>
+      <circle cx="14" cy="-16" r="4"/><circle cx="42" cy="-16" r="4"/></g>
+    <g stroke="#8B7865" stroke-width="3" stroke-linecap="round">
+      <path d="M-52 -32 L-52 -28 M-32 -32 L-32 -28 M-12 -32 L-12 -28 M8 -32 L8 -28 M28 -32 L28 -28 M48 -32 L48 -28"/>
+      <path d="M-52 -2 L-52 2 M-32 -2 L-32 2 M-12 -2 L-12 2 M8 -2 L8 2 M28 -2 L28 2 M48 -2 L48 2"/>
+    </g>
+    <!-- upper house + counterweight -->
+    <path d="M-60 -36 L-60 -74 Q-60 -88 -44 -88 L40 -88 Q58 -88 58 -68 L58 -36 Z"
+          fill="url(#orangePaint)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-52 -82 L32 -82" stroke="#FFC08C" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    <path d="M-44 -58 L32 -58" stroke="#C85A1D" stroke-width="2.5" opacity="0.7"/>
+    <!-- cab at front-left -->
+    <path d="M-58 -36 L-58 -102 Q-58 -112 -46 -112 L-8 -112 Q0 -112 0 -102 L0 -36 Z"
+          fill="url(#orangePaint)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-52 -102 L-8 -102 L-8 -58 L-52 -58 Z" fill="url(#glass)" stroke="#3E3128" stroke-width="2.6"/>
+    <path d="M-48 -98 L-34 -98 L-48 -84 Z" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="-30" cy="-78" r="10" fill="#F3C9A0" stroke="#3E3128" stroke-width="1.8"/>
+    <path d="M-42 -88 Q-30 -104 -18 -88 Z" fill="#F2B632" stroke="#3E3128" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M-44 -88 L-16 -88" stroke="#3E3128" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="-26" cy="-77" r="1.4" fill="#3E3128"/>
+    <rect x="-42" y="-122" width="13" height="10" rx="4" fill="#F2A632" stroke="#3E3128" stroke-width="2"/>
+    <circle cx="-35" cy="-124" r="11" fill="#FFD97A" opacity="0.28"/>
+    <!-- boom + stick + bucket reaching right-down in a resting pose -->
+    <path d="M10 -82 L58 -108 L68 -96 L22 -68 Z" fill="url(#orangePaint)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M60 -105 L108 -40 L94 -32 L48 -95 Z" fill="url(#orangePaint)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <!-- hydraulic pistons -->
+    <path d="M20 -62 L56 -94" stroke="#3E3128" stroke-width="5" stroke-linecap="round"/>
+    <path d="M20 -62 L56 -94" stroke="#D4CEC0" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M68 -94 L98 -52" stroke="#3E3128" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M68 -94 L98 -52" stroke="#D4CEC0" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="14" cy="-78" r="6" fill="#B85B1E" stroke="#3E3128" stroke-width="2"/>
+    <circle cx="62" cy="-100" r="6" fill="#B85B1E" stroke="#3E3128" stroke-width="2"/>
+    <circle cx="102" cy="-38" r="5" fill="#B85B1E" stroke="#3E3128" stroke-width="2"/>
+    <!-- bucket resting on ground -->
+    <path d="M96 -38 Q120 -42 124 -20 L118 4 Q106 12 92 6 L84 -16 Z"
+          fill="#C97A4B" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M96 -38 Q120 -42 124 -20" fill="none" stroke="#F2B632" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#8E7C68" stroke="#3E3128" stroke-width="1.2">
+      <path d="M92 6 L88 14 L95 11 Z M102 8 L99 16 L106 12 Z M112 6 L110 14 L117 10 Z"/>
+    </g>
+    <!-- little excavated dirt pile -->
+    <path d="M120 4 C130 -10 150 -12 164 0 L168 4 Z" fill="#C97A4B" stroke="#3E3128" stroke-width="2"/>
+  </g>
+
+  <!-- C. DUMP TRUCK WITH SOIL LOAD -->
+  <g transform="translate(1395 592)" filter="url(#softShadow)">
+    <ellipse cx="0" cy="3" rx="102" ry="12" fill="#4A3526" opacity="0.25"/>
+    <!-- chassis -->
+    <path d="M-98 -34 L98 -34 L98 -22 L-98 -22 Z" fill="#8E5C36" stroke="#3E3128" stroke-width="2.6"/>
+    <!-- wheels -->
+    <g>
+      <circle cx="-62" cy="-22" r="23" fill="url(#rubber)" stroke="#3E3128" stroke-width="3"/>
+      <circle cx="-62" cy="-22" r="12" fill="#D9C7AA" stroke="#3E3128" stroke-width="2"/>
+      <circle cx="-62" cy="-22" r="4.5" fill="#8E7C68"/>
+      <circle cx="56" cy="-22" r="23" fill="url(#rubber)" stroke="#3E3128" stroke-width="3"/>
+      <circle cx="56" cy="-22" r="12" fill="#D9C7AA" stroke="#3E3128" stroke-width="2"/>
+      <circle cx="56" cy="-22" r="4.5" fill="#8E7C68"/>
+    </g>
+    <g stroke="#8B7865" stroke-width="3" stroke-linecap="round">
+      <path d="M-72 -42 L-72 -38 M-62 -46 L-62 -42 M-52 -42 L-52 -38 M46 -42 L46 -38 M56 -46 L56 -42 M66 -42 L66 -38"/>
+    </g>
+    <!-- cab (front left) -->
+    <path d="M-100 -34 L-100 -76 Q-100 -88 -86 -88 L-42 -88 Q-34 -88 -34 -76 L-34 -34 Z"
+          fill="url(#yellowPaint)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-92 -80 L-44 -80 L-44 -48 L-92 -48 Z" fill="url(#glass)" stroke="#3E3128" stroke-width="2.4"/>
+    <path d="M-88 -76 L-74 -76 L-88 -62 Z" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="-66" cy="-60" r="10" fill="#F3C9A0" stroke="#3E3128" stroke-width="1.7"/>
+    <path d="M-78 -70 Q-66 -86 -54 -70 Z" fill="#F2B632" stroke="#3E3128" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M-80 -70 L-52 -70" stroke="#3E3128" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="-80" y="-98" width="13" height="10" rx="4" fill="#F2A632" stroke="#3E3128" stroke-width="2"/>
+    <!-- bumper & headlight -->
+    <rect x="-106" y="-44" width="9" height="18" rx="3" fill="#C9B39A" stroke="#3E3128" stroke-width="2"/>
+    <circle cx="-100" cy="-54" r="4.5" fill="#FFF4C4" stroke="#3E3128" stroke-width="1.6"/>
+    <!-- dump bed tilted slightly -->
+    <g transform="translate(32 -34) rotate(-6)">
+      <path d="M-58 0 L-62 -42 Q-62 -48 -54 -48 L56 -48 Q64 -48 64 -40 L58 0 Z"
+            fill="url(#orangePaint)" stroke="#3E3128" stroke-width="3" stroke-linejoin="round"/>
+      <!-- heaped clay soil & pebbles -->
+      <path d="M-54 -46 C-40 -62 -18 -68 0 -62 C18 -72 42 -64 56 -46 Z"
+            fill="#C97A4B" stroke="#3E3128" stroke-width="2.4"/>
+      <path d="M-36 -54 Q-16 -62 4 -56 M14 -60 Q32 -64 46 -52" fill="none" stroke="#E3A274" stroke-width="2.6" stroke-linecap="round"/>
+      <ellipse cx="-20" cy="-58" rx="6" ry="4" fill="#EDE0C8" stroke="#8A7056" stroke-width="1.2"/>
+      <ellipse cx="30" cy="-60" rx="5" ry="3.5" fill="#DCC9AB" stroke="#8A7056" stroke-width="1.2"/>
+      <!-- ribbed side -->
+      <g stroke="#B9531B" stroke-width="2.4" opacity="0.8">
+        <path d="M-38 -42 L-38 -6 M-16 -42 L-16 -6 M6 -42 L6 -6 M28 -42 L28 -6 M48 -42 L48 -6"/>
+      </g>
+      <path d="M-56 -44 L58 -44" stroke="#FFC08C" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+    </g>
+    <!-- exhaust puffs -->
+    <g fill="#FFF9EC" opacity="0.68">
+      <circle cx="-30" cy="-96" r="6"/><circle cx="-18" cy="-108" r="8"/><circle cx="-2" cy="-114" r="6"/>
+    </g>
+  </g>
+
+  <!-- ==================== 12. WILDFLOWERS & GRASS ==================== -->
+  <g>
+    <!-- meadow clusters -->
+    <use xlink:href="#flowerCream" transform="translate(112 618) scale(0.95)"/>
+    <use xlink:href="#flowerCoral" transform="translate(132 624) scale(0.82)"/>
+    <use xlink:href="#flowerBlue" transform="translate(96 628) scale(0.85)"/>
+    <use xlink:href="#flowerCream" transform="translate(282 594) scale(0.8)"/>
+    <use xlink:href="#flowerBlue" transform="translate(304 598) scale(0.75)"/>
+    <use xlink:href="#flowerCoral" transform="translate(620 586) scale(0.9)"/>
+    <use xlink:href="#flowerCream" transform="translate(642 592) scale(0.78)"/>
+    <use xlink:href="#flowerBlue" transform="translate(770 558) scale(0.8)"/>
+    <use xlink:href="#flowerCoral" transform="translate(792 562) scale(0.72)"/>
+    <use xlink:href="#flowerCream" transform="translate(1000 524) scale(0.74)"/>
+    <use xlink:href="#flowerBlue" transform="translate(1022 528) scale(0.7)"/>
+    <use xlink:href="#flowerCoral" transform="translate(1202 522) scale(0.8)"/>
+    <use xlink:href="#flowerCream" transform="translate(1224 526) scale(0.72)"/>
+    <use xlink:href="#flowerBlue" transform="translate(1364 550) scale(0.78)"/>
+    <use xlink:href="#flowerCoral" transform="translate(1388 556) scale(0.84)"/>
+    <use xlink:href="#flowerCream" transform="translate(1508 582) scale(0.9)"/>
+    <use xlink:href="#flowerBlue" transform="translate(1530 588) scale(0.82)"/>
+    <!-- near foreground blooms above cutaway -->
+    <use xlink:href="#flowerCoral" transform="translate(148 736) scale(1.15)"/>
+    <use xlink:href="#flowerCream" transform="translate(174 742) scale(1.05)"/>
+    <use xlink:href="#flowerBlue" transform="translate(198 740) scale(0.98)"/>
+    <use xlink:href="#flowerCream" transform="translate(452 738) scale(1.05)"/>
+    <use xlink:href="#flowerCoral" transform="translate(478 744) scale(0.95)"/>
+    <use xlink:href="#flowerBlue" transform="translate(822 712) scale(1.05)"/>
+    <use xlink:href="#flowerCream" transform="translate(850 716) scale(0.95)"/>
+    <use xlink:href="#flowerCoral" transform="translate(1060 712) scale(1.1)"/>
+    <use xlink:href="#flowerCream" transform="translate(1086 718) scale(0.98)"/>
+    <use xlink:href="#flowerBlue" transform="translate(1278 724) scale(1.05)"/>
+    <use xlink:href="#flowerCoral" transform="translate(1306 730) scale(1.12)"/>
+    <use xlink:href="#flowerCream" transform="translate(1476 738) scale(1.05)"/>
+    <!-- grass tufts -->
+    <use xlink:href="#grassTuft" transform="translate(130 744)"/>
+    <use xlink:href="#grassTuft" transform="translate(240 748) scale(0.9)"/>
+    <use xlink:href="#grassTuft" transform="translate(500 744) scale(0.95)"/>
+    <use xlink:href="#grassTuft" transform="translate(760 748) scale(0.9)"/>
+    <use xlink:href="#grassTuft" transform="translate(960 748) scale(1.05)"/>
+    <use xlink:href="#grassTuft" transform="translate(1170 744) scale(0.9)"/>
+    <use xlink:href="#grassTuft" transform="translate(1410 744)"/>
+    <use xlink:href="#grassTuft" transform="translate(1550 750) scale(0.95)"/>
+    <use xlink:href="#grassTuft" transform="translate(740 584) scale(0.75)"/>
+    <use xlink:href="#grassTuft" transform="translate(1110 528) scale(0.7)"/>
+    <use xlink:href="#grassTuft" transform="translate(1460 608) scale(0.8)"/>
+  </g>
+
+  <!-- ==================== 13. FOREGROUND SOIL CUTAWAY STRATA ==================== -->
+  <g filter="url(#clayEdge)">
+    <!-- clay layer -->
+    <path d="M0 816 C160 806 280 828 440 818 C600 808 720 830 880 820 C1040 810 1180 828 1340 816 C1460 807 1540 820 1600 814 L1600 900 L0 900 Z"
+          fill="url(#claySoil)" stroke="#8A4B2B" stroke-width="2.6"/>
+    <!-- pebble / gravel layer -->
+    <path d="M0 868 C140 862 290 876 440 866 C600 856 740 878 900 868 C1060 858 1200 874 1360 864 C1470 857 1540 868 1600 862 L1600 900 L0 900 Z"
+          fill="url(#pebbleBed)" stroke="#9C8164" stroke-width="2.4"/>
+    <!-- topsoil layer -->
+    <path d="M0 760 C110 748 230 768 360 760 C490 752 600 772 740 762 C880 752 990 770 1130 760 C1270 750 1420 768 1600 756 L1600 820 C1440 812 1320 830 1180 818 C1040 806 900 830 760 818 C620 806 480 830 340 818 C200 806 100 822 0 816 Z"
+          fill="url(#topsoil)" stroke="#4E3120" stroke-width="2.8"/>
+    <path d="M0 760 C110 748 230 768 360 760 C490 752 600 772 740 762 C880 752 990 770 1130 760 C1270 750 1420 768 1600 756 L1600 820 C1440 812 1320 830 1180 818 C1040 806 900 830 760 818 C620 806 480 830 340 818 C200 806 100 822 0 816 Z"
+          fill="url(#soilSpeck)" opacity="0.9"/>
+    <!-- grassy turf lip -->
+    <path d="M0 744 C120 732 240 752 360 744 C490 736 600 756 740 746 C880 736 990 754 1130 744 C1270 734 1420 752 1600 740 L1600 762 C1420 774 1270 756 1130 766 C990 776 880 758 740 768 C600 778 490 758 360 766 C240 774 120 754 0 766 Z"
+          fill="#86B365" stroke="#3E3128" stroke-width="2.6"/>
+    <path d="M0 744 C120 732 240 752 360 744 C490 736 600 756 740 746 C880 736 990 754 1130 744 C1270 734 1420 752 1600 740"
+          fill="none" stroke="#C7DE95" stroke-width="4" opacity="0.65"/>
+  </g>
+
+  <!-- roots, pebbles, little worm in the cutaway -->
+  <g fill="none" stroke="#6E452E" stroke-width="2.2" stroke-linecap="round" opacity="0.7">
+    <path d="M180 766 Q172 790 160 800 M160 800 Q152 806 144 806 M160 800 Q166 810 168 818"/>
+    <path d="M540 768 Q552 790 546 812 M546 812 Q536 820 532 828 M546 812 Q558 818 562 824"/>
+    <path d="M960 766 Q950 788 962 808 M962 808 Q974 814 978 822"/>
+    <path d="M1360 762 Q1372 786 1364 806 M1364 806 Q1352 814 1348 820"/>
+  </g>
+  <g opacity="0.92">
+    <use xlink:href="#pebble" transform="translate(90 884) scale(1.2)"/>
+    <use xlink:href="#pebble" transform="translate(178 890) scale(0.85)"/>
+    <use xlink:href="#pebble" transform="translate(290 878) scale(1.05)"/>
+    <use xlink:href="#pebble" transform="translate(420 888) scale(1.3)"/>
+    <use xlink:href="#pebble" transform="translate(530 882) scale(0.9)"/>
+    <use xlink:href="#pebble" transform="translate(650 890) scale(1.15)"/>
+    <use xlink:href="#pebble" transform="translate(790 880) scale(1.0)"/>
+    <use xlink:href="#pebble" transform="translate(920 888) scale(1.25)"/>
+    <use xlink:href="#pebble" transform="translate(1050 882) scale(0.9)"/>
+    <use xlink:href="#pebble" transform="translate(1180 890) scale(1.2)"/>
+    <use xlink:href="#pebble" transform="translate(1300 880) scale(1.0)"/>
+    <use xlink:href="#pebble" transform="translate(1440 888) scale(1.3)"/>
+    <use xlink:href="#pebble" transform="translate(1545 882) scale(0.95)"/>
+  </g>
+  <g fill="#E3B895" stroke="#8A5C3E" stroke-width="1.6">
+    <ellipse cx="240" cy="842" rx="7" ry="4"/><ellipse cx="700" cy="846" rx="6" ry="3.5"/>
+    <ellipse cx="1120" cy="842" rx="7.5" ry="4"/><ellipse cx="1490" cy="846" rx="6" ry="3.5"/>
+  </g>
+  <!-- friendly little worm -->
+  <path d="M340 836 Q352 826 364 836 Q376 846 388 834" fill="none" stroke="#E59883" stroke-width="7" stroke-linecap="round"/>
+  <path d="M340 836 Q352 826 364 836 Q376 846 388 834" fill="none" stroke="#3E3128" stroke-width="1.3" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="389" cy="832" r="1.6" fill="#3E3128"/>
+
+  <!-- ==================== 14. ATMOSPHERE & TEXTURE ==================== -->
+  <rect width="1600" height="900" fill="url(#sunWash)" pointer-events="none"/>
+  <rect width="1600" height="900" filter="url(#paperGrain)" opacity="0.9" pointer-events="none"/>
+  <rect width="1600" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

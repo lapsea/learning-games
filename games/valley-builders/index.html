@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Little Valley Builders</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="stage"></canvas>
+
+  <div id="hud" class="hidden-hud">
+    <div class="hud-left">
+      <button id="replayBtn" class="icon-btn" aria-label="Hear the word again" title="Hear the word again">
+        <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+          <path d="M12 25h10l13-11v36L22 39H12z" fill="#3E3128"/>
+          <path d="M40 23c4 4 4 14 0 18" fill="none" stroke="#3E3128" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M47 17c8 8 8 22 0 30" fill="none" stroke="#3E3128" stroke-width="4.5" stroke-linecap="round"/>
+        </svg>
+        <span class="pulse-ring"></span>
+        <span class="repeat-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16"><path d="M19 8a7 7 0 1 0 1 6" fill="none" stroke="#FFF8E8" stroke-width="2.6" stroke-linecap="round"/><path d="M19 3v6h-6" fill="none" stroke="#FFF8E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </button>
+      <div id="storyPill" class="pill">STORY 1 <span class="sep">/</span> 20</div>
+    </div>
+    <div id="progressWrap" class="hud-right" aria-label="Story progress"></div>
+  </div>
+
+  <div id="banner" class="banner"></div>
+  <div id="feedback" class="feedback"></div>
+
+  <div id="tray" class="tray hidden">
+    <div class="tray-top"><span class="tray-grip"></span></div>
+    <div id="choices" class="choices"></div>
+  </div>
+
+  <button id="actionBtn" class="action-btn" aria-label="Help the machine work">
+    <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+      <circle class="ring-bg" cx="60" cy="60" r="52"/>
+      <circle id="ringFill" class="ring-fill" cx="60" cy="60" r="52"/>
+    </svg>
+    <span class="pedal-inner"><span class="pedal-icon" aria-hidden="true">▼</span><span id="actionLabel">DIG!</span></span>
+  </button>
+
+  <div id="startScreen" class="overlay">
+    <div class="start-card">
+      <div class="start-badge">A LITTLE CONSTRUCTION ADVENTURE</div>
+      <h1>Little Valley<br><span>Builders</span></h1>
+      <p class="start-sub">Listen &nbsp;·&nbsp; Choose &nbsp;·&nbsp; Build</p>
+      <div id="saveInfo" class="save-info hidden"></div>
+      <button id="playBtn" class="play-btn">PLAY</button>
+      <button id="resetBtn" class="reset-btn hidden">Start over</button>
+      <div class="start-foot">20 stories &nbsp;•&nbsp; Made for little hands</div>
+    </div>
+  </div>
+
+  <div id="completeScreen" class="overlay hidden">
+    <div class="complete-ribbon">
+      <span class="start-badge">ALL 20 STORIES DONE</span>
+      <h1>You built <span>the valley!</span></h1>
+      <span class="complete-sub">Every road, roof, tree and river.</span>
+    </div>
+    <button id="againBtn" class="play-btn">PLAY AGAIN</button>
+  </div>
+</div>
+
+<script src="stories.js"></script>
+<script src="audio-data.js"></script>
+<script src="audio.js"></script>
+<script src="vehicles.js"></script>
+<script src="world.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

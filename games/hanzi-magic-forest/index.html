@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<title>汉字魔法森林</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="ico-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></g></symbol>
+  <symbol id="ico-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2l2.9 6.1 6.7.9-4.9 4.7 1.2 6.7L12 17.4l-5.9 3.2 1.2-6.7-4.9-4.7 6.7-.9z"/></symbol>
+  <symbol id="ico-cloud" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18.5h10.5a4 4 0 0 0 .5-7.96A5.7 5.7 0 0 0 6.8 9.3 4.6 4.6 0 0 0 7 18.5z"/></symbol>
+  <symbol id="ico-tree" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5L6.4 10h2.3L4.8 15.5h4.1V22h6.2v-6.5h4.1L15.3 10h2.3z"/></symbol>
+  <symbol id="ico-drop" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2S5.2 10.4 5.2 15a6.8 6.8 0 0 0 13.6 0c0-4.6-6.8-12.8-6.8-12.8z"/><path fill="#fff" opacity=".55" d="M9 14.4a3 3 0 0 0 3 3.2c.6 0 1-.5 1-1s-.5-.9-1.2-1a1.5 1.5 0 0 1-1.4-1.5c0-.5-.4-.9-.9-.9s-.5.5-.5 1.2z"/></symbol>
+  <symbol id="ico-bunny" viewBox="0 0 24 24"><path fill="currentColor" d="M7.2 2.4C5.6 2.4 5 5.2 5.7 9.3c.2 1.2.6 2.1 1 2.7-.5.9-.7 1.9-.7 3 0 3.9 2.7 6.6 6 6.6s6-2.7 6-6.6c0-1.1-.2-2.1-.7-3 .4-.6.8-1.5 1-2.7.7-4.1.1-6.9-1.5-6.9-1.4 0-2.3 2-2.6 5.2-.5-.1-1-.2-1.5-.2s-1 .1-1.5.2C9.5 4.4 8.6 2.4 7.2 2.4z"/><circle cx="9.7" cy="13.6" r="1" fill="#5b3a7a"/><circle cx="14.3" cy="13.6" r="1" fill="#5b3a7a"/><path d="M11.3 15.8c.4.4 1 .4 1.4 0" stroke="#5b3a7a" stroke-width="1" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="ico-sparkle" viewBox="0 0 24 24"><path fill="currentColor" d="M11.2 2l1.7 6.3L19 10l-6.1 1.7L11.2 18l-1.7-6.3L3.4 10l6.1-1.7zM18.5 15l.8 2.7L22 18.5l-2.7.8L18.5 22l-.8-2.7-2.7-.8 2.7-.8z"/></symbol>
+  <symbol id="ico-speaker" viewBox="0 0 24 24"><path fill="currentColor" d="M4 9.2h3.4L12 5.2v13.6l-4.6-4H4a1 1 0 0 1-1-1v-3.6a1 1 0 0 1 1-1z"/><path d="M15.2 8.8a4.5 4.5 0 0 1 0 6.4M17.8 6.2a8.2 8.2 0 0 1 0 11.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="ico-mute" viewBox="0 0 24 24"><path fill="currentColor" d="M4 9.2h3.4L12 5.2v13.6l-4.6-4H4a1 1 0 0 1-1-1v-3.6a1 1 0 0 1 1-1z"/><path d="M15.5 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="ico-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="currentColor"/><path d="M9.4 9.3a2.7 2.7 0 1 1 4.3 2.2c-1 .7-1.7 1.2-1.7 2.4" stroke="#fff" stroke-width="2.1" stroke-linecap="round" fill="none"/><circle cx="12" cy="17.1" r="1.3" fill="#fff"/></symbol>
+  <symbol id="ico-book" viewBox="0 0 24 24"><path fill="currentColor" d="M3.5 4.8c2.4-1 4.9-.8 7 .4v14.4c-2.1-1.2-4.6-1.4-7-.4zm17 0c-2.4-1-4.9-.8-7 .4v14.4c2.1-1.2 4.6-1.4 7-.4z"/></symbol>
+  <symbol id="ico-wand" viewBox="0 0 24 24"><path d="M4 20L16.5 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path fill="currentColor" d="M16.2 3.2l1 2.6 2.6 1-2.6 1-1 2.6-1-2.6-2.6-1 2.6-1zM19.2 12.6l.6 1.6 1.6.6-1.6.6-.6 1.6-.6-1.6-1.6-.6 1.6-.6zM5.6 11l.5 1.3L7.4 13l-1.3.5L5.6 14.8 5.1 13.5 3.8 13l1.3-.7z"/></symbol>
+  <symbol id="ico-hint" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.4a6.8 6.8 0 0 0-4 12.3c.7.5 1 1.1 1 2v.6h6v-.6c0-.9.3-1.5 1-2A6.8 6.8 0 0 0 12 2.4z"/><rect x="9" y="18.5" width="6" height="2" rx="1" fill="currentColor"/><rect x="10" y="21.2" width="4" height="1.6" rx=".8" fill="currentColor"/></symbol>
+  <symbol id="ico-skip" viewBox="0 0 24 24"><path d="M20 11.2a8 8 0 1 1-2.6-5.4M20 4.2v4.4h-4.4" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="ico-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="ico-arrow" viewBox="0 0 24 24"><path d="M5 12h13m-5-5l5 5-5 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="ico-gift" viewBox="0 0 24 24"><rect x="3.5" y="9.5" width="17" height="11" rx="2" fill="currentColor"/><rect x="2.5" y="6.5" width="19" height="4" rx="1.4" fill="currentColor" opacity=".85"/><path d="M12 6.5V20.5" stroke="#fff" stroke-width="2"/><path d="M12 6.5C9.5 6.5 7 5.4 7 3.8S9.4 2.2 12 6.5zm0 0c2.5 0 5-1.1 5-2.7S14.6 2.2 12 6.5z" fill="currentColor"/></symbol>
+  <symbol id="ico-voice" viewBox="0 0 24 24"><rect x="9" y="2.6" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.8 10.8a6.2 6.2 0 0 0 12.4 0M12 17v4.2M8.8 21.2h6.4" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="ico-check" viewBox="0 0 24 24"><path d="M5 12.6l4.6 4.6L19 7.6" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+</svg>
+
+<div id="app" class="theme-0">
+  <div id="world-container" aria-label="汉字魔法森林 3D 场景"></div>
+
+  <div id="ui-layer">
+    <header id="hud-top">
+      <div class="hud-left">
+        <div class="forest-bar-card">
+          <div class="forest-bar-head">
+            <svg class="ico ico-sun"><use href="#ico-sun"/></svg>
+            <span class="forest-label">森林苏醒度</span>
+            <span id="forest-percent" class="forest-percent">0%</span>
+          </div>
+          <div class="forest-track"><div id="forest-progress-fill" class="forest-fill"></div></div>
+        </div>
+        <div id="zone-name-chip" class="zone-name-chip">云朵天空城</div>
+      </div>
+      <div class="hud-right">
+        <div class="star-pill" aria-label="星星数量">
+          <svg class="ico"><use href="#ico-star"/></svg>
+          <span id="star-count">0</span>
+        </div>
+        <button id="btn-voice" class="icon-btn" type="button" aria-label="选择朗读音色" title="朗读音色"><svg class="ico"><use href="#ico-voice"/></svg></button>
+        <button id="btn-mute" class="icon-btn" type="button" aria-label="静音开关" aria-pressed="false"><svg class="ico"><use href="#ico-speaker"/></svg></button>
+        <button id="btn-help" class="icon-btn" type="button" aria-label="新手指引"><svg class="ico"><use href="#ico-help"/></svg></button>
+        <button id="btn-collection" class="icon-btn" type="button" aria-label="汉字图鉴"><svg class="ico"><use href="#ico-book"/></svg></button>
+      </div>
+    </header>
+
+    <div id="top-center-stack">
+      <div id="quiz-hint-bar" class="quiz-hint-bar">
+        <span id="quiz-prompt" aria-live="polite">听一听，点出正确的汉字石</span>
+        <span id="hint-reveal" class="hint-reveal" aria-live="polite" hidden></span>
+      </div>
+
+      <div id="newbie-task" class="newbie-task" hidden>
+        <svg class="ico"><use href="#ico-gift"/></svg>
+        <span>新手任务：试试 木 + 木 = ？</span>
+        <button id="btn-task-go" type="button">去合字</button>
+      </div>
+    </div>
+
+    <div id="center-feedback" class="center-feedback" aria-live="polite" hidden>
+      <div id="star-particles" class="star-particles"></div>
+      <div class="feedback-card">
+        <div class="feedback-char-row">
+          <span id="fb-char" class="feedback-char">雨</span>
+          <span id="fb-pinyin" class="feedback-pinyin">yǔ</span>
+        </div>
+        <button id="fb-word" class="feedback-word" type="button" aria-label="点击重读奖励字">下雨</button>
+        <div id="fb-desc" class="feedback-desc">雨滴叮咚落下来</div>
+        <div id="fb-stars" class="feedback-stars"></div>
+      </div>
+    </div>
+
+    <!-- 与 3D 符文石同步的隐藏可聚焦按钮列表，供键盘与读屏使用 -->
+    <div id="a11y-choices" class="a11y-choices" role="group" aria-label="可键盘选择的汉字石"></div>
+
+    <footer id="hud-bottom">
+      <div class="wood-tray">
+        <div id="action-bar" class="action-bar">
+          <button id="btn-replay" class="action-btn" type="button" aria-label="再听一次目标字">
+            <svg class="ico"><use href="#ico-speaker"/></svg><span class="wave-mark" aria-hidden="true"></span><span>再听一次</span>
+          </button>
+          <button id="btn-hint" class="action-btn" type="button">
+            <svg class="ico"><use href="#ico-hint"/></svg><span>提示</span>
+          </button>
+          <button id="btn-skip" class="action-btn" type="button">
+            <svg class="ico"><use href="#ico-skip"/></svg><span>换一个字</span>
+          </button>
+        </div>
+        <div id="zone-bar" class="zone-bar" aria-label="五个魔法主题区"></div>
+      </div>
+      <button id="btn-combo" class="combo-cta" type="button" aria-label="合字魔法">
+        <svg class="ico"><use href="#ico-wand"/></svg><span>合字魔法</span>
+      </button>
+    </footer>
+
+    <div id="toast" class="toast" aria-live="polite" hidden></div>
+    <div id="storage-notice" class="storage-notice" aria-live="polite" hidden>
+      <span>此浏览模式暂时无法保存进度，关闭页面后会重新开始</span>
+      <button id="btn-storage-close" type="button" aria-label="知道了">知道了</button>
+    </div>
+  </div>
+
+  <!-- 合字庆祝（独立于 ui-layer，层级高于弹窗遮罩，确保 3D 合字清晰可见） -->
+  <div id="combo-celebration" class="combo-celebration" hidden>
+    <div id="star-particles-combo" class="star-particles"></div>
+    <div class="combo-result-card">
+      <div id="combo-equation" class="combo-equation">木 + 木 = 林</div>
+      <div class="combo-badges">
+        <span id="combo-pinyin" class="combo-pinyin"></span>
+        <button id="combo-word" class="combo-word" type="button" aria-label="点击重读合出的字"></button>
+      </div>
+      <div id="combo-result-desc" class="combo-result-desc"></div>
+    </div>
+  </div>
+
+  <!-- 欢迎页 -->
+  <div id="welcome-overlay" class="overlay welcome-overlay">
+    <div class="welcome-card">
+      <div class="welcome-art">
+        <div class="welcome-sun"><svg class="ico"><use href="#ico-sun"/></svg></div>
+        <div class="welcome-cloud c1"><svg class="ico"><use href="#ico-cloud"/></svg></div>
+        <div class="welcome-cloud c2"><svg class="ico"><use href="#ico-cloud"/></svg></div>
+        <div class="welcome-chars"><span>木</span><span>林</span><span>森</span></div>
+        <div class="welcome-stars"><svg class="ico"><use href="#ico-sparkle"/></svg></div>
+      </div>
+      <h1>欢迎来到<br>汉字魔法森林</h1>
+      <p>听一听，点一点，<br>让汉字施魔法吧！</p>
+      <button id="btn-start" class="big-start-btn" type="button">
+        <svg class="ico"><use href="#ico-sparkle"/></svg>
+        <span>开始冒险</span>
+        <svg class="ico"><use href="#ico-arrow"/></svg>
+      </button>
+      <button id="btn-welcome-voice" class="welcome-voice-btn" type="button">
+        <svg class="ico"><use href="#ico-voice"/></svg>
+        <span id="welcome-voice-label">朗读音色：婷婷 · 试听 / 更换</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- 新手指引 -->
+  <div id="guide-overlay" class="overlay guide-overlay" hidden>
+    <div class="guide-bubble" id="guide-bubble">
+      <div class="guide-illustration" id="guide-illustration"></div>
+      <div class="guide-step-dots" id="guide-dots"></div>
+      <h2 id="guide-title"></h2>
+      <p id="guide-text"></p>
+      <div class="guide-actions">
+        <button id="guide-skip" class="guide-text-btn" type="button">跳过</button>
+        <button id="guide-next" class="guide-primary-btn" type="button">下一步</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 合字祭坛 -->
+  <div id="combo-overlay" class="overlay bottom-overlay" hidden>
+    <div class="sheet combo-sheet">
+      <div class="sheet-head">
+        <div class="sheet-title"><svg class="ico"><use href="#ico-wand"/></svg> 合字祭坛</div>
+        <button id="btn-combo-close" class="close-btn" type="button" aria-label="关闭"><svg class="ico"><use href="#ico-close"/></svg></button>
+      </div>
+      <p class="sheet-sub">点两个字放进符文槽，看看会变出什么！</p>
+      <div id="combo-slots-row" class="combo-slots-row">
+        <button id="combo-slot-0" class="rune-slot" type="button" data-slot="0"><span class="slot-placeholder">?</span></button>
+        <span class="combo-plus">+</span>
+        <button id="combo-slot-1" class="rune-slot" type="button" data-slot="1"><span class="slot-placeholder">?</span></button>
+        <span class="combo-equals">=</span>
+        <div id="combo-preview" class="combo-preview">?</div>
+      </div>
+      <div class="combo-tools">
+        <button id="btn-recipe-hint" class="pill-btn" type="button"><svg class="ico"><use href="#ico-book"/></svg> 配方提示</button>
+        <button id="btn-combo-clear" class="pill-btn" type="button"><svg class="ico"><use href="#ico-skip"/></svg> 重新选</button>
+      </div>
+      <div id="combo-candidates" class="candidate-grid"></div>
+    </div>
+  </div>
+
+  <!-- 配方提示 -->
+  <div id="recipe-overlay" class="overlay" hidden>
+    <div class="sheet modal-sheet recipe-sheet">
+      <div class="sheet-head">
+        <div class="sheet-title"><svg class="ico"><use href="#ico-book"/></svg> 魔法配方</div>
+        <button id="btn-recipe-close" class="close-btn" type="button" aria-label="关闭"><svg class="ico"><use href="#ico-close"/></svg></button>
+      </div>
+      <p class="sheet-sub">可做的配方点一下会给你线索，还要自己把两个字放进符文槽哦</p>
+      <div id="recipe-list" class="recipe-list"></div>
+    </div>
+  </div>
+
+  <!-- 汉字图鉴 -->
+  <div id="collection-overlay" class="overlay" hidden>
+    <div class="sheet modal-sheet collection-sheet">
+      <div class="sheet-head">
+        <div class="sheet-title"><svg class="ico"><use href="#ico-book"/></svg> 我的汉字图鉴</div>
+        <button id="btn-collection-close" class="close-btn" type="button" aria-label="关闭"><svg class="ico"><use href="#ico-close"/></svg></button>
+      </div>
+      <div class="collection-meta">
+        <span id="learned-count">已认识 0 / 500 字</span>
+        <span id="combo-count">合字 0 次</span>
+      </div>
+      <div id="collection-tabs" class="collection-tabs"></div>
+      <div id="collection-grid" class="collection-grid"></div>
+      <div class="collection-foot">
+        <button id="btn-reset" class="reset-btn" type="button">重置进度</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 朗读音色设置（仅自然中文音色） -->
+  <div id="voice-overlay" class="overlay" hidden>
+    <div class="sheet modal-sheet voice-sheet">
+      <div class="sheet-head">
+        <div class="sheet-title"><svg class="ico"><use href="#ico-voice"/></svg> 朗读音色</div>
+        <button id="btn-voice-close" class="close-btn" type="button" aria-label="关闭"><svg class="ico"><use href="#ico-close"/></svg></button>
+      </div>
+      <p class="sheet-sub">都是自然中文音色，点「试听」听一听，选一个孩子喜欢的</p>
+      <div id="voice-list" class="voice-list" role="radiogroup" aria-label="中文朗读音色"></div>
+      <div class="voice-foot">
+        <button id="btn-voice-default" class="pill-btn" type="button">恢复默认（婷婷）</button>
+        <button id="btn-voice-done" class="pill-btn voice-done" type="button">完成</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 二次确认 -->
+  <div id="confirm-overlay" class="overlay" hidden>
+    <div class="confirm-card">
+      <h2>要重新开始吗？</h2>
+      <p>已认识的汉字和星星都会清空哦</p>
+      <div class="confirm-actions">
+        <button id="btn-confirm-no" class="pill-btn" type="button">不要</button>
+        <button id="btn-confirm-yes" class="danger-btn" type="button">确定重置</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 森林苏醒庆祝 -->
+  <div id="victory-overlay" class="overlay" hidden>
+    <div class="victory-card">
+      <div class="victory-icon"><svg class="ico"><use href="#ico-sun"/></svg></div>
+      <h2>森林苏醒啦！</h2>
+      <p>五个魔法区域都亮起来了，<br>你真是最棒的汉字小魔法师！</p>
+      <div id="victory-stats" class="victory-stats"></div>
+      <button id="btn-victory-close" class="big-start-btn" type="button">继续玩</button>
+    </div>
+  </div>
+</div>
+
+<script>/*__THREE__*/</script>
+<script>/*__DATA__*/</script>
+<script>/*__AUDIO__*/</script>
+<script>/*__AUDIO_EXTRA__*/</script>
+<script>/*__WORLD__*/</script>
+<script>/*__GAME__*/</script>
+</body>
+</html>
