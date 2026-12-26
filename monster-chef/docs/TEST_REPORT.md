@@ -1,6 +1,6 @@
 # 《怪兽餐厅 · 小小厨师》新版测试报告
 
-测试对象：`monster-chef-v2/怪兽餐厅-小小厨师-新版.html`（177.0 KB，单文件离线包）
+测试对象：`怪兽餐厅-小小厨师-新版.html`（177.0 KB，单文件离线包）
 测试环境：macOS + Chrome Headless（Playwright），直接以 `file://` 打开；iPad 横竖屏以 1024×768、768×1024 触控视口模拟；断网以 Playwright `offline: true` 模拟。
 最终复测：全部通过，控制台与页面错误 `0`。
 
