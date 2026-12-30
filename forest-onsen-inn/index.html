@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Forest Onsen Inn · 森林温泉旅馆</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23D94F3D'/><circle cx='16' cy='16' r='6' fill='%23F6EBD7'/></svg>" />
+  <link rel="stylesheet" href="./styles.css?v=voice-1" />
+  <script>
+    // A reload must also refresh nested ES imports on the local preview server.
+    // Keep the much larger, unchanged Three.js library cacheable.
+    const local = ['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname);
+    const revision = local ? Date.now() : 'voice-1';
+    const imports = { three: './vendor/three.module.js' };
+    for (const name of ['main', 'game', 'config', 'animal-models', 'characters',
+                       'items', 'audio', 'fish-speech', 'voice-settings', 'ui', 'world', 'details', 'palette']) {
+      const path = './src/' + name + '.js';
+      imports[path] = path + '?v=' + revision;
+    }
+    const map = document.createElement('script');
+    map.type = 'importmap';
+    map.textContent = JSON.stringify({ imports });
+    document.head.append(map);
+  </script>
+</head>
+<body>
+  <div id="stage">
+    <div id="game-root">
+      <canvas id="scene-canvas"></canvas>
+      <div id="startup" role="status" lang="zh-CN">
+        <img src="./assets/portraits/capybara-1.png" width="96" height="96" alt="" />
+        <span>正在准备温泉…</span>
+        <button type="button" hidden>重新加载</button>
+      </div>
+    </div>
+  </div>
+  <script type="module">
+    const startup = document.getElementById('startup');
+    try {
+      await import('./src/main.js');
+      startup.remove();
+    } catch (error) {
+      console.error(error);
+      startup.querySelector('span').textContent = '游戏启动失败，请重新加载';
+      const retry = startup.querySelector('button');
+      retry.hidden = false;
+      retry.onclick = () => location.reload();
+    }
+  </script>
+</body>
+</html>

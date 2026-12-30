@@ -1,0 +1,9 @@
+# 依赖与系统文件
+node_modules/
+.DS_Store
+*.log
+
+# 开发期临时缩略图 / 裁剪检查图
+*_view.jpg
+concept/hero-ref.jpg
+screenshots/guest-crop.png

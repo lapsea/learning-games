@@ -1,0 +1,55 @@
+<!doctype html>
+<meta charset="utf-8">
+<base href="../">
+<title>English caption layout test</title>
+<link rel="stylesheet" href="./styles.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<div id="game-root"></div>
+<output style="position:absolute;top:40%;left:4%;color:black;background:white;max-width:92%"></output>
+<script type="module">
+import {createUI} from './src/ui.js';
+import {buildOrderText} from './src/audio.js';
+import {ITEM_DEFS} from './src/config.js';
+
+const root = document.getElementById('game-root');
+const ui = createUI(root);
+const text = root.querySelector('.onsen-order__text');
+const caption = root.querySelector('.onsen-caption');
+const output = document.querySelector('output');
+const ids = ITEM_DEFS.map(item => item.id);
+const names = Object.fromEntries(ITEM_DEFS.map(item => [item.id,item.en]));
+let count = 0, maxLines = 0, worstOrder, failures = 0;
+ui.setCaptionsEnabled(true);
+function show(itemIds) {
+  const orderText = buildOrderText(itemIds);
+  ui.setOrderState({active:true,species:'capybara',itemIds,orderText,trayIds:[itemIds[0]]});
+  return orderText;
+}
+function test(itemIds) {
+  if (itemIds.length >= 2) {
+    const sentence = show(itemIds);
+    const marks = Array.from(text.querySelectorAll('mark'));
+    const lines = Math.round(text.offsetHeight / parseFloat(getComputedStyle(text).lineHeight));
+    if (lines > maxLines) {
+      maxLines = lines;
+      worstOrder = itemIds;
+    }
+    if (text.textContent !== sentence || marks.length !== itemIds.length ||
+        !marks[0].classList.contains('is-got') ||
+        marks.some((word,i) => word.textContent.toLowerCase() !== names[itemIds[i]] || word.getClientRects().length !== 1) ||
+        lines > (itemIds.length === 2 ? 2 : 3)) failures++;
+    count++;
+  }
+  if (itemIds.length < 4) {
+    for (const id of ids) if (!itemIds.includes(id)) test([...itemIds,id]);
+  }
+}
+test([]);
+show(worstOrder);
+ui.showCaption('A ' + names[worstOrder[1]]);
+if (!caption.querySelector('mark')) failures++;
+ui.setCaptionsEnabled(false);
+if (text.textContent || !caption.hidden) failures++;
+ui.setCaptionsEnabled(true);
+output.textContent = JSON.stringify({count,failures,maxLines,worstOrder});
+</script>
