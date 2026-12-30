@@ -7,3 +7,7 @@ node_modules/
 *_view.jpg
 concept/hero-ref.jpg
 screenshots/guest-crop.png
+
+# QA 生成的截图和视频
+/screenshots/*
+!/screenshots/gameplay.png

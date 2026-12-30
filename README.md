@@ -39,7 +39,7 @@ python3 -m http.server 8792 --bind 127.0.0.1 --directory forest-onsen-inn
 
 ### 森林温泉旅馆
 
-![森林温泉旅馆游玩画面，动物客人在柜台点单](forest-onsen-inn/screenshots/final-02-day-order.png)
+![森林温泉旅馆游玩画面，水豚用英语点单，木桶和味噌汤已经放进托盘](forest-onsen-inn/screenshots/gameplay.png)
 
 ## 从源码构建
 
